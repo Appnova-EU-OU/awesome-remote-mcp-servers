@@ -1,0 +1,17 @@
+{
+  "name": "ctxfw",
+  "description": "High-assurance in-memory Tree-Sitter AST context firewall and pruning MCP server for coding agents (-72.4% token mass).",
+  "git_url": "https://github.com/heuristicolab/ctxfw",
+  "author_github": "heuristicolab",
+  "category": "ai-agents",
+  "tags": [
+    "aiagents",
+    "anthropic",
+    "astpruning",
+    "codeanalysis",
+    "contextwindow"
+  ],
+  "license": "Apache-2.0",
+  "status": "active",
+  "homepage": "https://glama.ai/mcp/servers/heuristicolab/ctxfw"
+}
