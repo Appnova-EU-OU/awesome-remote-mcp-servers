@@ -1,0 +1,17 @@
+{
+  "name": "figlens",
+  "description": "🔍 Offline Figma MCP server and CLI for coding agents (Claude Code, Codex, Cursor, OpenCode). Reads saved .fig files: layout, SVG assets, reference renders, screenshot comparison and revision diffs. No Figma login, Dev Mode seat or API rate limits.",
+  "git_url": "https://github.com/runkids/figlens",
+  "author_github": "runkids",
+  "category": "security",
+  "tags": [
+    "agentskills",
+    "aiagents",
+    "claudecode",
+    "cli",
+    "codex"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://figlens.runkids.cc"
+}
