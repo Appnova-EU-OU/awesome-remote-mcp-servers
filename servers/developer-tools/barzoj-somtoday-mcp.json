@@ -1,0 +1,17 @@
+{
+  "name": "somtoday-mcp",
+  "description": "Read-only MCP server for the Somtoday parent portal (unofficial)",
+  "git_url": "https://github.com/barzoj/somtoday-mcp",
+  "author_github": "barzoj",
+  "category": "developer-tools",
+  "tags": [
+    "education",
+    "mcp",
+    "modelcontextprotocol",
+    "ouderportaal",
+    "somtoday"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://www.npmjs.com/package/somtoday-mcp"
+}
