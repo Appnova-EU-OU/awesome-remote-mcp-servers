@@ -1,0 +1,16 @@
+{
+  "name": "superzoo-mcp",
+  "description": "Read-only pet supply search, price lookup, and store availability across Super zoo storefronts in Slovakia, Czechia, and Poland.",
+  "git_url": "https://github.com/benjaminstary/superzoo-mcp",
+  "author_github": "benjaminstary",
+  "category": "search",
+  "tags": [
+    "superzoo",
+    "read",
+    "only",
+    "pet",
+    "supply"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
