@@ -1,0 +1,17 @@
+{
+  "name": "secondhand-mcp",
+  "description": "Facebook Marketplace MCP server that also searches eBay, Depop and Poshmark. Works with Claude Desktop, Claude Code and other MCP clients.",
+  "git_url": "https://github.com/jlsookiki/secondhand-mcp",
+  "author_github": "jlsookiki",
+  "category": "search",
+  "tags": [
+    "aitools",
+    "claude",
+    "depop",
+    "ebay",
+    "facebookmarketplace"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://secondhandmcp.com"
+}
