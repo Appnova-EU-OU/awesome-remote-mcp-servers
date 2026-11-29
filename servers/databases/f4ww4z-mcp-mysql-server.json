@@ -1,0 +1,14 @@
+{
+  "name": "mcp-mysql-server",
+  "description": "A Model Context Protocol server for MySQL database operations",
+  "git_url": "https://github.com/f4ww4z/mcp-mysql-server",
+  "author_github": "f4ww4z",
+  "category": "databases",
+  "tags": [
+    "mysql",
+    "database",
+    "operations"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
