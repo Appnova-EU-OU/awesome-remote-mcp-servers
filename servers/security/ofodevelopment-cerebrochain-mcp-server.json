@@ -1,0 +1,17 @@
+{
+  "name": "cerebrochain-mcp-server",
+  "description": "The first logistics/WMS MCP server for AI agents. Live carrier rate shopping, inventory, orders, fleet tracking, demand forecasting. Remote OAuth 2.1 connector + npm stdio; pay-as-you-go prepaid credits.",
+  "git_url": "https://github.com/OFODevelopment/cerebrochain-mcp-server",
+  "author_github": "OFODevelopment",
+  "category": "security",
+  "tags": [
+    "aiagent",
+    "cerebrochain",
+    "claude",
+    "logistics",
+    "mcp"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://cerebrochain.com"
+}
