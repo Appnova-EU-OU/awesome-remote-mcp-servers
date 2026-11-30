@@ -1,0 +1,17 @@
+{
+  "name": "amazon-data-mcp",
+  "description": "Official MCP bridge for 19 Amazon commerce and market intelligence tools",
+  "git_url": "https://github.com/Pangolin-spg/amazon-data-mcp",
+  "author_github": "Pangolin-spg",
+  "category": "databases",
+  "tags": [
+    "amazon",
+    "data",
+    "official",
+    "bridge",
+    "commerce"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://www.pangolinfo.com/amazon-data-mcp/"
+}
