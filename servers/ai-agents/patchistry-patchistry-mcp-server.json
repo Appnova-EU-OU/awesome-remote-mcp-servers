@@ -1,0 +1,17 @@
+{
+  "name": "patchistry-mcp-server",
+  "description": "Patchistry MCP server — AI agent commerce tools (list canvases, list patches, recommend builds, shipping, contact). Built with Model Context Protocol SDK. Deployable to Vercel free tier.",
+  "git_url": "https://github.com/patchistry/patchistry-mcp-server",
+  "author_github": "patchistry",
+  "category": "ai-agents",
+  "tags": [
+    "agenticcommerce",
+    "aiagents",
+    "aicommerce",
+    "anthropic",
+    "claude"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://patchistry.com"
+}
