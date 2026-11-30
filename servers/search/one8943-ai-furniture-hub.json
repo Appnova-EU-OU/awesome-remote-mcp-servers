@@ -1,0 +1,17 @@
+{
+  "name": "ai-furniture-hub",
+  "description": "MCP server for AI agents: 15 tools, 300+ products, 31 categories. mm-precision furniture search, curated sets, replacement finder with fit_score, AI visibility diagnosis, OpenAPI 3.1, Rakuten live API. Japan home & lifestyle hub.",
+  "git_url": "https://github.com/ONE8943/ai-furniture-hub",
+  "author_github": "ONE8943",
+  "category": "search",
+  "tags": [
+    "affiliate",
+    "ai",
+    "aiagent",
+    "aio",
+    "curated"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://ai-furniture-hub.onrender.com"
+}
