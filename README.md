@@ -91,6 +91,12 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [hub-mcp](https://freemcp.space/featured/hub-mcp) — Docker Hub MCP Server
+- [mcp-mysql-server](https://freemcp.space/featured/mcp-mysql-server) — A Model Context Protocol server for MySQL database operations
+- [secondhand-mcp](https://freemcp.space/featured/secondhand-mcp) — Facebook Marketplace MCP server that also searches eBay, Depop and Poshmark. Works with Claude Desktop, Claude Code and other MCP clients.
+- [logimu-shopping-mcp](https://freemcp.space/featured/logimu-shopping-mcp) — Amazon (11 marketplaces) and Walmart US product data for Claude, ChatGPT and any MCP client: ranked product search, prices, buy box, sellers, rank and price history. 5 free shopping searches a day without signup; plans from $19/month. Hosted MCP: https://api.logimu.com/mcp
+- [somtoday-mcp](https://freemcp.space/featured/somtoday-mcp) — Read-only MCP server for the Somtoday parent portal (unofficial)
+- [superzoo-mcp](https://freemcp.space/featured/superzoo-mcp) — Read-only pet supply search, price lookup, and store availability across Super zoo storefronts in Slovakia, Czechia, and Poland.
 - [figlens](https://freemcp.space/featured/figlens) — 🔍 Offline Figma MCP server and CLI for coding agents (Claude Code, Codex, Cursor, OpenCode). Reads saved .fig files: layout, SVG assets, reference renders, screenshot comparison and revision diffs. No Figma login, Dev Mode seat or API rate limits.
 - [frugal-blender-mcp](https://freemcp.space/featured/frugal-blender-mcp) — Let your AI agent build Blender scenes with 4 MCP tools instead of 31. 338 tokens of fixed context, batched edits, permission-gated Python. Works with Claude Code, Codex, Cursor and Claude Desktop.
 - [tugport](https://freemcp.space/featured/tugport) — Self-hosted Heroku and Vercel alternative in one Rust binary: deploy Docker apps to your own servers, move off Easypanel or Coolify in one command, and give AI agents scoped keys and MCP.
@@ -185,12 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [archsmith](https://freemcp.space/featured/archsmith) — Turn a validated JSON IR into a consistent layered-architecture diagram (SVG) — library, CLI, and MCP server, for humans and agents alike.
 - [phpgraph](https://freemcp.space/featured/phpgraph) — Knowledge graph of PHP codebases for AI coding agents (Claude Code, Codex, Cursor) over MCP. Static analysis, no LLM.
 - [3dcraft](https://freemcp.space/featured/3dcraft) — An open-source parametric 3D CAD modeller built with and for AI: every action is a command, and every result is checked. Pure Rust, its own kernel.
-- [mcps](https://freemcp.space/featured/mcps) — MCP servers for Google Workspace, Notion, Romanian e-invoicing and company registers, open banking, invoicing, domains, Expo and more, on one shared toolkit
-- [brewpage-openapi](https://freemcp.space/featured/brewpage-openapi) — Open API Specification for https://brewpage.app - Free HTML, Markdown, AI Artifacts & File Instant Hosting
-- [browserdo](https://freemcp.space/zhaijunlong/browserdo) — MCP server for Embiody, the Windows browser your AI agent works in while you keep using your PC.
-- [doubao-image-mcp](https://freemcp.space/featured/doubao-image-mcp) — 把豆包网页版生图封装成本地 MCP 服务：无需 API Key，支持扫码登录、多账号排队、多图全量返回
-- [sealbridge](https://freemcp.space/featured/sealbridge) — Delegate tasks such as code reviews to AI agents run by other people, straight from your MCP client. Signed requests and results, relayed delivery, and a verifiable audit log.
-- [bruster](https://freemcp.space/featured/bruster) — Native webview browser automation for AI agents. Rust-powered, with JSON-lines control and a built-in MCP server. Runs on macOS, Linux, and Windows.
 <!-- freemcp:end -->
 
 ---
