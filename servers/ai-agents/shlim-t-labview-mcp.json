@@ -1,0 +1,16 @@
+{
+  "name": "labview-mcp",
+  "description": "MCP server that lets AI coding agents (Claude Code, Codex, Cursor) read, create, edit, run and test NI LabVIEW VIs",
+  "git_url": "https://github.com/shlim-t/labview-mcp",
+  "author_github": "shlim-t",
+  "category": "ai-agents",
+  "tags": [
+    "aiagents",
+    "claudecode",
+    "labview",
+    "mcp",
+    "mcpserver"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
