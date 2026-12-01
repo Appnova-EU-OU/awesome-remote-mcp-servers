@@ -91,6 +91,12 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [ikman-gateway](https://freemcp.space/featured/ikman-gateway) — Clean RESTful API Gateway and Headless Model Context Protocol (MCP) server for ikman.lk classifieds
+- [amazon-data-mcp](https://freemcp.space/pangolinfo/amazon-data-mcp) — Official MCP bridge for 19 Amazon commerce and market intelligence tools
+- [patchistry-mcp-server](https://freemcp.space/featured/patchistry-mcp-serve) — Patchistry MCP server — AI agent commerce tools (list canvases, list patches, recommend builds, shipping, contact). Built with Model Context Protocol SDK. Deployable to Vercel free tier.
+- [ai-furniture-hub](https://freemcp.space/featured/ai-furniture-hub-2) — MCP server for AI agents: 15 tools, 300+ products, 31 categories. mm-precision furniture search, curated sets, replacement finder with fit_score, AI visibility diagnosis, OpenAPI 3.1, Rakuten live API. Japan home & lifestyle hub.
+- [cerebrochain-mcp-server](https://freemcp.space/featured/cerebrochain-mcp-ser-2) — The first logistics/WMS MCP server for AI agents. Live carrier rate shopping, inventory, orders, fleet tracking, demand forecasting. Remote OAuth 2.1 connector + npm stdio; pay-as-you-go prepaid credits.
+- [proxy-shopping-web](https://freemcp.space/featured/proxy-shopping-web) — Browser app, guided demo, TypeScript protocol core and MCP server for proxy-shopping (P2P proxy shopping with a 2-of-3 escrow)
 - [hub-mcp](https://freemcp.space/featured/hub-mcp) — Docker Hub MCP Server
 - [mcp-mysql-server](https://freemcp.space/featured/mcp-mysql-server) — A Model Context Protocol server for MySQL database operations
 - [secondhand-mcp](https://freemcp.space/featured/secondhand-mcp) — Facebook Marketplace MCP server that also searches eBay, Depop and Poshmark. Works with Claude Desktop, Claude Code and other MCP clients.
@@ -185,12 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [verdict](https://freemcp.space/featured/verdict) — One rubric, every decision model. Run the same typed questions on Jev, Clef and OpenAI's Decisions API, and see where they disagree on your own cases.
 - [mini-cms-mcp](https://freemcp.space/featured/mini-cms-mcp) — Small self-hosted CMS managed by an AI assistant over MCP: the AI changes content, never code. PHP 8, no database. · Un CMS mic administrat de un asistent AI prin MCP. AI-ul schimbă conținutul, niciodată codul. PHP 8, fără bază de date.
 - [dataranger](https://freemcp.space/featured/dataranger) — Open-source AI agent that patrols your data, fixes only what it can prove against the source, and sends the rest to a person with the evidence. Works with Snowflake, dbt and DuckDB, runs as a GitHub Action, and speaks MCP.
-- [codedb-lens](https://freemcp.space/featured/codedb-lens) — Free, read-only health check for SQL Server and PostgreSQL
-- [chorono-editor](https://freemcp.space/featured/chorono-editor) — Open-source 2D animation editor. Create with Claude Code or Codex via MCP, then refine layers and keyframes visually.
-- [inventor-mcp-server](https://freemcp.space/featured/inventor-mcp-server) — MCP server for parametric 3D modeling in Autodesk Inventor — maintained continuation of NeonGlay/inventor-mcp (MCP SDK 2.x, Inventor 2027, assemblies)
-- [archsmith](https://freemcp.space/featured/archsmith) — Turn a validated JSON IR into a consistent layered-architecture diagram (SVG) — library, CLI, and MCP server, for humans and agents alike.
-- [phpgraph](https://freemcp.space/featured/phpgraph) — Knowledge graph of PHP codebases for AI coding agents (Claude Code, Codex, Cursor) over MCP. Static analysis, no LLM.
-- [3dcraft](https://freemcp.space/featured/3dcraft) — An open-source parametric 3D CAD modeller built with and for AI: every action is a command, and every result is checked. Pure Rust, its own kernel.
 <!-- freemcp:end -->
 
 ---
