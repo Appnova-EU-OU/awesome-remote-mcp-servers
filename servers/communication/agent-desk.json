@@ -1,0 +1,16 @@
+{
+  "name": "Agent Desk",
+  "description": "Agent Desk is a free, open-source tool that tells US insurance agents whether they can call, autodial or text a lead, and cites the rule behind each answer.",
+  "git_url": "https://github.com/yellowstake/agent-desk",
+  "author_github": "yellowstake",
+  "category": "communication",
+  "tags": [
+    "tcpa",
+    "insurance",
+    "compliance"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "npm_package": "@yellowstake/agent-desk",
+  "homepage": "https://yellowstake.com/tools/agent-desk"
+}
