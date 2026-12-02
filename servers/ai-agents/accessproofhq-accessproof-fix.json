@@ -1,0 +1,17 @@
+{
+  "name": "accessproof-fix",
+  "description": "Find the accessibility problems on your site and get a fix for each. CLI, GitHub Action and MCP server for coding agents, built on axe-core.",
+  "git_url": "https://github.com/accessproofhq/accessproof-fix",
+  "author_github": "accessproofhq",
+  "category": "ai-agents",
+  "tags": [
+    "a11y",
+    "accessibility",
+    "axecore",
+    "cli",
+    "githubaction"
+  ],
+  "license": "AGPL-3.0",
+  "status": "active",
+  "homepage": "https://accessproofhq.vercel.app"
+}
