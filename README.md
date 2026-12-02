@@ -91,6 +91,12 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [ozon-mcp](https://freemcp.space/featured/ozon-mcp) — MCP-сервер для Ozon Seller API и Performance API — подключите любого AI-агента к кабинету продавца
+- [bestprice-mcp](https://freemcp.space/featured/bestprice-mcp) — Official BestPrice MCP and WebMCP for shopping decisions, product search, offer comparison, and price history
+- [cartai-mcp-server](https://freemcp.space/featured/cartai-mcp-server) — Agentic checkout for platforms. Search products, get live pricing and place orders on merchant sites worldwide from one MCP server.
+- [xoom-foods-mcp](https://freemcp.space/featured/xoom-foods-mcp) — MCP server for XOOM FOODS — lets AI assistants browse 105+ restaurant meals, check plans, compare prices, and generate order links
+- [mcp-price-tracker](https://freemcp.space/featured/mcp-price-tracker) — Model Context Protocol (MCP) server for price tracking, a price tracker and price drop watcher for shop pages. Check and watch product prices on ordinary shop pages. Works with Claude Desktop, Claude Code and Cursor.
+- [accessproof-fix](https://freemcp.space/featured/accessproof-fix) — Find the accessibility problems on your site and get a fix for each. CLI, GitHub Action and MCP server for coding agents, built on axe-core.
 - [ikman-gateway](https://freemcp.space/featured/ikman-gateway) — Clean RESTful API Gateway and Headless Model Context Protocol (MCP) server for ikman.lk classifieds
 - [amazon-data-mcp](https://freemcp.space/pangolinfo/amazon-data-mcp) — Official MCP bridge for 19 Amazon commerce and market intelligence tools
 - [patchistry-mcp-server](https://freemcp.space/featured/patchistry-mcp-serve) — Patchistry MCP server — AI agent commerce tools (list canvases, list patches, recommend builds, shipping, contact). Built with Model Context Protocol SDK. Deployable to Vercel free tier.
@@ -185,12 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [mcp-events-bridge](https://freemcp.space/featured/mcp-events-bridge) — Turn webhooks into MCP Events for AI agents, with the hosted Hookdeck Event Gateway receiving and delivering them. Sources include Resend, GitHub, Stripe, Slack and any signed webhook. Poll tools and a Claude Code plugin cover clients without MCP Events support.
 - [Karakoram](https://freemcp.space/featured/karakoram) — Self-hosted database and stateful-service orchestration on infrastructure you run: Zerops, Dokploy or Nomad.
 - [vibe-monitor](https://freemcp.space/featured/vibe-monitor) — Apache-2.0 local stdio MCP server for read-only architecture checks, evolution checkpoints, and actionable findings for AI coding agents.
-- [string-utility-belt](https://freemcp.space/featured/string-utility-belt) — Chain string transformations into visual pipelines with live previews — 246 utilities as a web app, CLI, HTTP API, MCP server and browser/VS Code extensions.
-- [nucleo](https://freemcp.space/featured/nucleo) — WordPress page builder with an MCP server for AI agents
-- [spring-runtime-mcp](https://freemcp.space/featured/spring-runtime-mcp) — Read-only, sanitized Spring Boot runtime diagnostics (beans, conditions, routes, health, migrations, startup, config, OpenAPI, drift) for coding agents over MCP
-- [verdict](https://freemcp.space/featured/verdict) — One rubric, every decision model. Run the same typed questions on Jev, Clef and OpenAI's Decisions API, and see where they disagree on your own cases.
-- [mini-cms-mcp](https://freemcp.space/featured/mini-cms-mcp) — Small self-hosted CMS managed by an AI assistant over MCP: the AI changes content, never code. PHP 8, no database. · Un CMS mic administrat de un asistent AI prin MCP. AI-ul schimbă conținutul, niciodată codul. PHP 8, fără bază de date.
-- [dataranger](https://freemcp.space/featured/dataranger) — Open-source AI agent that patrols your data, fixes only what it can prove against the source, and sends the rest to a person with the evidence. Works with Snowflake, dbt and DuckDB, runs as a GitHub Action, and speaks MCP.
 <!-- freemcp:end -->
 
 ---
