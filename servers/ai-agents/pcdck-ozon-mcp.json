@@ -1,0 +1,17 @@
+{
+  "name": "ozon-mcp",
+  "description": "MCP-сервер для Ozon Seller API и Performance API — подключите любого AI-агента к кабинету продавца",
+  "git_url": "https://github.com/PCDCK/ozon-mcp",
+  "author_github": "PCDCK",
+  "category": "ai-agents",
+  "tags": [
+    "aiagent",
+    "claude",
+    "ecommerce",
+    "fastmcp",
+    "mcp"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://github.com/PCDCK/ozon-mcp"
+}
