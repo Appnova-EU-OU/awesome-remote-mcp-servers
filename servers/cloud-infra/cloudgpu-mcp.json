@@ -1,0 +1,32 @@
+{
+  "name": "CloudGPU MCP",
+  "description": "GPU rental (per-minute billing, stops when destroyed) and an OpenAI-compatible model API on one balance for AI agents, with live GPU quotes, budget-capped jobs, and remote Streamable HTTP support.",
+  "git_url": "https://github.com/cloudgpu-app/cloudgpu-mcp",
+  "npm_package": "cloudgpu-mcp",
+  "homepage": "https://cloudgpu.app/docs/mcp",
+  "author_github": "cloudgpu-app",
+  "category": "cloud-infra",
+  "tags": [
+    "gpu",
+    "cloud-gpu",
+    "gpu-rental",
+    "cuda",
+    "ai-agents",
+    "inference",
+    "compute"
+  ],
+  "env_keys": [
+    {
+      "key": "CLOUDGPU_API_KEY",
+      "kind": "optional",
+      "description": "CloudGPU API key for running budgeted GPU jobs (not required for free quote/offer read-only tools)."
+    },
+    {
+      "key": "CLOUDGPU_MAX_SPEND_USD",
+      "kind": "optional",
+      "description": "Optional per-job spending cap in USD enforced by the MCP server."
+    }
+  ],
+  "license": "MIT",
+  "status": "active"
+}
