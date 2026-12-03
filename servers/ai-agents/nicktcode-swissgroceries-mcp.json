@@ -1,0 +1,16 @@
+{
+  "name": "swissgroceries-mcp",
+  "description": "MCP server for Swiss grocery stores: Migros, Coop, Aldi, Denner, Lidl",
+  "git_url": "https://github.com/nicktcode/swissgroceries-mcp",
+  "author_github": "nicktcode",
+  "category": "ai-agents",
+  "tags": [
+    "aldi",
+    "anthropic",
+    "claude",
+    "coop",
+    "denner"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
