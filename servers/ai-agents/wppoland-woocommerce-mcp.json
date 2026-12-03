@@ -1,0 +1,17 @@
+{
+  "name": "woocommerce-mcp",
+  "description": "Read-only Model Context Protocol (MCP) server for WordPress + WooCommerce: give Claude and other AI agents access to products, orders, sales reports and posts over the REST API. By wppoland.com",
+  "git_url": "https://github.com/wppoland/woocommerce-mcp",
+  "author_github": "wppoland",
+  "category": "ai-agents",
+  "tags": [
+    "aiagents",
+    "anthropic",
+    "claude",
+    "ecommerce",
+    "llmtools"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://wppoland.com/en/services/mcp-server-development/"
+}
