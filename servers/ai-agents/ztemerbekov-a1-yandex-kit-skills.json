@@ -1,0 +1,17 @@
+{
+  "name": "a1-yandex-kit-skills",
+  "description": "Скажите обычными словами, что должно получиться в магазине на Яндекс KIT, — ассистент сделает и проверит результат. Для Claude, Cursor, Codex и других AI-клиентов.",
+  "git_url": "https://github.com/ztemerbekov/a1-yandex-kit-skills",
+  "author_github": "ztemerbekov",
+  "category": "ai-agents",
+  "tags": [
+    "agentskills",
+    "aiagents",
+    "ecommerce",
+    "mcp",
+    "mcpserver"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://t.me/a1_yandex_kit_skills"
+}
