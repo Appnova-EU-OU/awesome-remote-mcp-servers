@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [swissgroceries-mcp](https://freemcp.space/featured/swissgroceries-mcp) — MCP server for Swiss grocery stores: Migros, Coop, Aldi, Denner, Lidl
+- [woocommerce-mcp](https://freemcp.space/featured/woocommerce-mcp) — Read-only Model Context Protocol (MCP) server for WordPress + WooCommerce: give Claude and other AI agents access to products, orders, sales reports and posts over the REST API. By wppoland.com
+- [colormeshop-mcp](https://freemcp.space/featured/colormeshop-mcp) — Official remote MCP server for Color Me Shop
+- [just-mcp-work](https://freemcp.space/featured/just-mcp-work) — Save your coding agent's context for code: discover and run tasks across Just, Go, Make, CMake, and Docker through one local MCP server, with compact run results and full logs on demand. Put guardrails around your coding agents' commands.
 - [ozon-mcp](https://freemcp.space/featured/ozon-mcp) — MCP-сервер для Ozon Seller API и Performance API — подключите любого AI-агента к кабинету продавца
 - [bestprice-mcp](https://freemcp.space/featured/bestprice-mcp) — Official BestPrice MCP and WebMCP for shopping decisions, product search, offer comparison, and price history
 - [cartai-mcp-server](https://freemcp.space/featured/cartai-mcp-server) — Agentic checkout for platforms. Search products, get live pricing and place orders on merchant sites worldwide from one MCP server.
@@ -170,7 +174,7 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [showboard](https://freemcp.space/featured/showboard) — Your coding agent answers with dashboards, not paragraphs. An MCP server for Claude Code, Codex, Cursor, Gemini CLI and more: charts and tables from read-only SQL on Postgres, SQLite, Excel or CSV, in your browser, your app or a terminal pane. 2.7× cheaper than Claude Code making the charts itself.
 - [vilsem-mcp](https://freemcp.space/featured/vilsem-mcp) — Author custom Power BI visuals on the live Power BI Desktop model: real-data previews with automatic critique, then commit to PBIP reports and edit later in plain language.
 - [isingq-toolkit](https://freemcp.space/featured/isingq-toolkit) — IsingQ toolkit for MCP and DeepSeek Harness: guided QUBO modeling, local validation, and user-confirmed solving. 面向 MCP 与原生 Agent 的 QUBO 建模与 IsingQ 求解工具集。
-- [ruTS-mcp](https://freemcp.space/featured/ruts-mcp) — MCP-сервер для ruTS: статистики русского текста как инструменты для LLM-агентов
+- [ruTS-mcp](https://freemcp.space/sshk/ruts-mcp) — MCP-сервер для ruTS: статистики русского текста как инструменты для LLM-агентов
 - [kitsune](https://freemcp.space/featured/kitsune) — MCP server that lets AI agents use your Firefox, Zen, or LibreWolf browser.
 - [openregistry](https://freemcp.space/featured/openregistry) — OpenRegistry - the world's first MCP and API for live company profile, directors, shareholders, financials and filings directly from official government registries worldwide. 90+ countries.
 - [agent-config](https://freemcp.space/featured/agent-config) — Skills, rules, slash commands and subagents for Claude Code, routed by intent and compiled into other coding agents — every claim machine-checked, including the artifact counts in these badges.
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [gravityport](https://freemcp.space/fengseekling/gravityport) — GravityPort is a free AI asset manager for macOS and Windows. Images and videos from ChatGPT, Gemini, Flow, Google AI Studio, Codex, Grok and Jimeng land in a library on your computer, with their prompts, reference images and sources. Every AI creation leaves a trail.
 - [gemini-pro-mcp](https://freemcp.space/featured/gemini-pro-mcp) — Use your Google AI Pro subscription from Claude, Codex, Antigravity and Gemini CLI: Gemini via Antigravity, Flow, Gemini app, Notebooks, Jules, Omni video and Nano Banana images. One-command setup. MCP server.
 - [plunger](https://freemcp.space/featured/plunger) — An HTTP client built for AI agents: an MCP server and a command line that send requests safely, plus a native window to see what the agent did. Rust, no account, no telemetry.
-- [velloo](https://freemcp.space/featured/velloo) — Local-first design canvas for AI coding agents. Recreate a real React screen, explore directions visually, then ship the winner back into your app.
-- [mcp-events-bridge](https://freemcp.space/featured/mcp-events-bridge) — Turn webhooks into MCP Events for AI agents, with the hosted Hookdeck Event Gateway receiving and delivering them. Sources include Resend, GitHub, Stripe, Slack and any signed webhook. Poll tools and a Claude Code plugin cover clients without MCP Events support.
-- [Karakoram](https://freemcp.space/featured/karakoram) — Self-hosted database and stateful-service orchestration on infrastructure you run: Zerops, Dokploy or Nomad.
-- [vibe-monitor](https://freemcp.space/featured/vibe-monitor) — Apache-2.0 local stdio MCP server for read-only architecture checks, evolution checkpoints, and actionable findings for AI coding agents.
 <!-- freemcp:end -->
 
 ---
