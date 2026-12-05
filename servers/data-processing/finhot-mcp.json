@@ -1,0 +1,11 @@
+{
+  "name": "FinHot MCP",
+  "description": "Anonymous, read-only remote MCP server for bilingual China and global financial market intelligence: latest items, topic search, hot stories, and daily, weekly, and monthly briefs. No sign-in or API key required.",
+  "git_url": "https://github.com/wangdada8208/finhot-mcp",
+  "homepage": "https://finhot.wangdada8208.xyz/en/agent",
+  "author_github": "wangdada8208",
+  "category": "data-processing",
+  "tags": ["finance", "market-data", "news", "china", "research", "remote-mcp"],
+  "license": "MIT",
+  "status": "active"
+}
