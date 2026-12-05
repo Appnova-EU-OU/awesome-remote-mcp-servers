@@ -1,0 +1,16 @@
+{
+  "name": "ambee-mcp",
+  "description": "The official Model Context Protocol server for Ambee. It gives any MCP-compatible AI assistant — Claude, ChatGPT, Cursor, VS Code, Ollama, and more — direct access to live air quality, pollen, and weather data.",
+  "git_url": "https://github.com/ambeelabs/ambee-mcp",
+  "author_github": "ambeelabs",
+  "category": "communication",
+  "tags": [
+    "ambee",
+    "official",
+    "gives",
+    "any",
+    "compatible"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
