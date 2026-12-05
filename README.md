@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [chestny-znak-mcp-ru](https://freemcp.space/featured/chestny-znak-mcp-ru) — MCP-сервер для Честного знака (ГИС МТ и СУЗ): 33 метода, коды маркировки, заказы на эмиссию, отчёты | MCP server for Chestny ZNAK, the Russian product labelling system (GIS MT and SUZ): 33 methods.
+- [a1-yandex-kit-skills](https://freemcp.space/featured/a1-yandex-kit-skills) — Скажите обычными словами, что должно получиться в магазине на Яндекс KIT, — ассистент сделает и проверит результат. Для Claude, Cursor, Codex и других AI-клиентов.
+- [voila-sdk](https://freemcp.space/featured/voila-sdk) — Voila.ca shopping sdk and mcp to make shopping accessible to coding agents
+- [webotee-mcp](https://freemcp.space/featured/webotee-mcp) — Amazon Product Research MCP connector for Claude & ChatGPT — Webotee AI Connect
 - [swissgroceries-mcp](https://freemcp.space/featured/swissgroceries-mcp) — MCP server for Swiss grocery stores: Migros, Coop, Aldi, Denner, Lidl
 - [woocommerce-mcp](https://freemcp.space/featured/woocommerce-mcp) — Read-only Model Context Protocol (MCP) server for WordPress + WooCommerce: give Claude and other AI agents access to products, orders, sales reports and posts over the REST API. By wppoland.com
 - [colormeshop-mcp](https://freemcp.space/featured/colormeshop-mcp) — Official remote MCP server for Color Me Shop
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [ictcontact-mcp](https://freemcp.space/featured/ictcontact-mcp) — MCP server for ICTContact / ICTDialer — monitor outbound campaigns and start/stop them. By ICT Innovations.
 - [postfader-fl-studio-mcp](https://freemcp.space/featured/postfader-fl-studio) — FL Studio MCP server: let Claude, Codex, Cursor, or any MCP client read, mix, compose, and edit the project you have open. Read-only by default, every change read back. Windows + macOS.
 - [msty-admin-mcp](https://freemcp.space/featured/msty-admin-mcp) — AI-powered administration for Msty Studio Desktop. 56 MCP tools for database insights, config sync, local model orchestration, and Claude handoff workflows.
-- [datris-platform-oss](https://freemcp.space/featured/datris-platform-oss) — The Data Control Plane for AI Agents — acquire, validate, and land data over MCP with scoped keys, approval gates, and an audit log. Self-hosted, open source.
-- [gravityport](https://freemcp.space/fengseekling/gravityport) — GravityPort is a free AI asset manager for macOS and Windows. Images and videos from ChatGPT, Gemini, Flow, Google AI Studio, Codex, Grok and Jimeng land in a library on your computer, with their prompts, reference images and sources. Every AI creation leaves a trail.
-- [gemini-pro-mcp](https://freemcp.space/featured/gemini-pro-mcp) — Use your Google AI Pro subscription from Claude, Codex, Antigravity and Gemini CLI: Gemini via Antigravity, Flow, Gemini app, Notebooks, Jules, Omni video and Nano Banana images. One-command setup. MCP server.
-- [plunger](https://freemcp.space/featured/plunger) — An HTTP client built for AI agents: an MCP server and a command line that send requests safely, plus a native window to see what the agent did. Rust, no account, no telemetry.
 <!-- freemcp:end -->
 
 ---
