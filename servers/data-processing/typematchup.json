@@ -1,0 +1,11 @@
+{
+  "name": "TypeMatchup",
+  "description": "Look up Pokémon by name and calculate attack multipliers against single- or dual-type defenders from the modern 18-type chart. The hosted MCP endpoint is https://www.typematchup.org/api/mcp and requires no API key.",
+  "git_url": "https://github.com/lincyang720/type-chart-calculator",
+  "author_github": "lincyang720",
+  "homepage": "https://www.typematchup.org/",
+  "category": "data-processing",
+  "tags": ["pokemon", "type-chart", "game-data", "calculator"],
+  "license": "MIT",
+  "status": "active"
+}
