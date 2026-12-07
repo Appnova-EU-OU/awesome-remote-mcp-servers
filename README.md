@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [touch-grass](https://freemcp.space/featured/touch-grass) — A Claude Code plugin that teaches your AI agent to remind you to go outside. Weather-aware, sunset-aware, session-aware. Ships an MCP server + SessionStart hook + skill.
+- [eco-router-mcp](https://freemcp.space/featured/eco-router-mcp) — MCP server that helps AI agents pick the lowest-carbon cloud region for a workload.
+- [gov-data-mcp](https://freemcp.space/featured/gov-data-mcp) — US government open-data tools for AI agents, as one MCP server - EPA, FEMA, USGS, NOAA, FAA, USACE, FDIC, HUD and more. Runs locally: npx gov-data-mcp
+- [honest-gios-air-mcp](https://freemcp.space/featured/honest-gios-air-mcp) — Local MCP server for GIOŚ Polish air-quality API
 - [wildfire-mcp-server](https://freemcp.space/featured/wildfire-mcp-server) — Detect, monitor and analyze potential wildfires globally using NASA FIRMS, OpenWeatherMap and Google Earth Engine data.
 - [atmospore-mcp](https://freemcp.space/featured/atmospore-mcp) — MCP (Model Context Protocol) server for Atmospore — pollen forecast tools for Claude and other AI assistants.
 - [ambee-mcp](https://freemcp.space/featured/ambee-mcp) — The official Model Context Protocol server for Ambee. It gives any MCP-compatible AI assistant — Claude, ChatGPT, Cursor, VS Code, Ollama, and more — direct access to live air quality, pollen, and weather data.
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [openregistry](https://freemcp.space/featured/openregistry) — OpenRegistry - the world's first MCP and API for live company profile, directors, shareholders, financials and filings directly from official government registries worldwide. 90+ countries.
 - [agent-config](https://freemcp.space/featured/agent-config) — Skills, rules, slash commands and subagents for Claude Code, routed by intent and compiled into other coding agents — every claim machine-checked, including the artifact counts in these badges.
 - [fm-mcp](https://freemcp.space/featured/fm-mcp) — Let Claude Code and Codex delegate simple text work to the on-device model for Apple Foundation Models. One Rust binary.
-- [allure-testops-mcp](https://freemcp.space/featured/allure-testops-mcp) — MCP server for Allure TestOps — projects, launches, test cases, test results
-- [datasentry](https://freemcp.space/featured/datasentry) — Find, explain, and safely fix bad data. Local-first data quality for files, databases, CI pipelines, and AI agents.
-- [csv-contract-preflight-mcp](https://freemcp.space/featured/csv-contract-preflig) — Local MCP adapter for autonomous-agent CSV checks using the buyer's own Apify account. Free MIT adapter; upstream $0.01 per completed report.
-- [shipi18n](https://freemcp.space/featured/shipi18n) — Catch broken translations before you ship: dropped placeholders, missing keys, collapsed plurals — and, with your own LLM key, the mistranslations structure checks cannot see. CLI, MCP server, GitHub Action. Apache-2.0, no account, no server.
 <!-- freemcp:end -->
 
 ---
