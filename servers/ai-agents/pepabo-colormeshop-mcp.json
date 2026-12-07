@@ -1,0 +1,17 @@
+{
+  "name": "colormeshop-mcp",
+  "description": "Official remote MCP server for Color Me Shop",
+  "git_url": "https://github.com/pepabo/colormeshop-mcp",
+  "author_github": "pepabo",
+  "category": "ai-agents",
+  "tags": [
+    "aiagent",
+    "colorme",
+    "ecommerce",
+    "mcp",
+    "modelcontextprotocol"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://help.shop-pro.jp/hc/ja/articles/49646901116819"
+}
