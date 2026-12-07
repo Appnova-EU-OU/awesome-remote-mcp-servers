@@ -1,0 +1,13 @@
+{
+  "name": "hub-mcp",
+  "description": "Docker Hub MCP Server",
+  "git_url": "https://github.com/docker/hub-mcp",
+  "author_github": "docker",
+  "category": "cloud-infra",
+  "tags": [
+    "hub",
+    "docker"
+  ],
+  "license": "Apache-2.0",
+  "status": "active"
+}
