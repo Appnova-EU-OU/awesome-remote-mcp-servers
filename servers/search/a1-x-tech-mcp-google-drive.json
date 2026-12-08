@@ -1,0 +1,16 @@
+{
+  "name": "mcp-google-drive",
+  "description": "MCP server for the Google Drive API: search, organize, upload, download, export, share and comment on Drive files",
+  "git_url": "https://github.com/A1-x-Tech/mcp-google-drive",
+  "author_github": "A1-x-Tech",
+  "category": "search",
+  "tags": [
+    "aiagents",
+    "claude",
+    "cursor",
+    "googleapi",
+    "googledrive"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
