@@ -91,6 +91,11 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [Kops](https://freemcp.space/magnifigo/kops) — Read-only `kubectl` helper exposed to Claude Code via MCP. Six tools, all strictly read-only — verbs (`get`, `describe`, `logs`) are hardcoded; user input only fills argument values, never the verb itself.
+- [agentic-swmm-workflow](https://freemcp.space/featured/agentic-swmm-workflo) — Agentic SWMM is an automated, auditable, and memory-informed framework for reproducible stormwater modelling, integrating QGIS and EPA SWMM through the aiswmm runtime, reusable Skills, and MCP interfaces, with QA verification, provenance tracking, calibration support, and Codex, Hermes, Claude code as well as OpenClaw compatibility
+- [Agentic-MIKE-Plus](https://freemcp.space/featured/agentic-mike-plus) — Skills + MCP server for Claude Code, Codex, Hermes, or OpenClaw - headless MIKE+ automated modelling and analysis (inspect, edit, run, read, plot), no GUI.
+- [birdnet-go-mcp](https://freemcp.space/zax0rz/birdnet-go-mcp) — Model Context Protocol (MCP) server & CLI for BirdNET-Go bioacoustic observatories
+- [MediSense-AI](https://freemcp.space/featured/medisense-ai) — Evidence-grounded medication safety, clinical trial discovery & deterministic red-flag triage backed by OpenFDA, RxNorm, ClinicalTrials.gov & PubMed (Web, MCP & SKILL.md).
 - [touch-grass](https://freemcp.space/featured/touch-grass) — A Claude Code plugin that teaches your AI agent to remind you to go outside. Weather-aware, sunset-aware, session-aware. Ships an MCP server + SessionStart hook + skill.
 - [eco-router-mcp](https://freemcp.space/featured/eco-router-mcp) — MCP server that helps AI agents pick the lowest-carbon cloud region for a workload.
 - [gov-data-mcp](https://freemcp.space/featured/gov-data-mcp) — US government open-data tools for AI agents, as one MCP server - EPA, FEMA, USGS, NOAA, FAA, USACE, FDIC, HUD and more. Runs locally: npx gov-data-mcp
@@ -186,11 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [showboard](https://freemcp.space/featured/showboard) — Your coding agent answers with dashboards, not paragraphs. An MCP server for Claude Code, Codex, Cursor, Gemini CLI and more: charts and tables from read-only SQL on Postgres, SQLite, Excel or CSV, in your browser, your app or a terminal pane. 2.7× cheaper than Claude Code making the charts itself.
 - [vilsem-mcp](https://freemcp.space/featured/vilsem-mcp) — Author custom Power BI visuals on the live Power BI Desktop model: real-data previews with automatic critique, then commit to PBIP reports and edit later in plain language.
 - [isingq-toolkit](https://freemcp.space/featured/isingq-toolkit) — IsingQ toolkit for MCP and DeepSeek Harness: guided QUBO modeling, local validation, and user-confirmed solving. 面向 MCP 与原生 Agent 的 QUBO 建模与 IsingQ 求解工具集。
-- [ruTS-mcp](https://freemcp.space/sshk/ruts-mcp) — MCP-сервер для ruTS: статистики русского текста как инструменты для LLM-агентов
-- [kitsune](https://freemcp.space/featured/kitsune) — MCP server that lets AI agents use your Firefox, Zen, or LibreWolf browser.
-- [openregistry](https://freemcp.space/featured/openregistry) — OpenRegistry - the world's first MCP and API for live company profile, directors, shareholders, financials and filings directly from official government registries worldwide. 90+ countries.
-- [agent-config](https://freemcp.space/featured/agent-config) — Skills, rules, slash commands and subagents for Claude Code, routed by intent and compiled into other coding agents — every claim machine-checked, including the artifact counts in these badges.
-- [fm-mcp](https://freemcp.space/featured/fm-mcp) — Let Claude Code and Codex delegate simple text work to the on-device model for Apple Foundation Models. One Rust binary.
 <!-- freemcp:end -->
 
 ---
