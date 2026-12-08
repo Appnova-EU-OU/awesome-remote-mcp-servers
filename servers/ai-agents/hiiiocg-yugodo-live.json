@@ -1,0 +1,17 @@
+{
+  "name": "Yugodo-Live",
+  "description": "Rust-based 3D VTuber engine. Tell your AI one sentence and your VRM avatar is ready to stream: iPhone / webcam face tracking, Spout output.",
+  "git_url": "https://github.com/HIIIOCG/Yugodo-Live",
+  "author_github": "HIIIOCG",
+  "category": "ai-agents",
+  "tags": [
+    "3davatar",
+    "aiagent",
+    "facetracking",
+    "geminicliextension",
+    "ifacialmocap"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://hiiiodigital.com/products/yugodo-live/"
+}
