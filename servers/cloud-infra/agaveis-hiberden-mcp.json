@@ -1,0 +1,16 @@
+{
+  "name": "hiberden-mcp",
+  "description": "Hiberden MCP connector — read and verify your local media archive (3-2-1 across LTO tape, disk, NAS, S3 cloud) from an AI assistant. Desktop extension (MCPB) for Claude Desktop.",
+  "git_url": "https://github.com/Agaveis/hiberden-mcp",
+  "author_github": "Agaveis",
+  "category": "cloud-infra",
+  "tags": [
+    "hiberden",
+    "connector",
+    "read",
+    "verify",
+    "your"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
