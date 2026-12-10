@@ -1,0 +1,17 @@
+{
+  "name": "laserpdf",
+  "description": "Lightweight PDF viewer and editor for Windows: edit text, sign, redact, OCR, tables to Excel. Offline, with a built-in MCP server.",
+  "git_url": "https://github.com/BatuhanCakmakk/laserpdf",
+  "author_github": "BatuhanCakmakk",
+  "category": "databases",
+  "tags": [
+    "mcp",
+    "mcpserver",
+    "modelcontextprotocol",
+    "ocr",
+    "pdf"
+  ],
+  "license": "GPL-3.0",
+  "status": "active",
+  "homepage": "https://apps.microsoft.com/detail/9NWK3HL0L4KB"
+}
