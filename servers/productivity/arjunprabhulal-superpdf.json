@@ -1,0 +1,17 @@
+{
+  "name": "superpdf",
+  "description": "A PDF reader, CLI and MCP server that run on your computer: tables, charts, headings and scans to Markdown, HTML or JSON.",
+  "git_url": "https://github.com/arjunprabhulal/superpdf",
+  "author_github": "arjunprabhulal",
+  "category": "productivity",
+  "tags": [
+    "cli",
+    "mcp",
+    "mcpserver",
+    "nodejs",
+    "ocr"
+  ],
+  "license": "Apache-2.0",
+  "status": "active",
+  "homepage": "https://superpdf.ai"
+}
