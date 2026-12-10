@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [arlcoin.io](https://freemcp.space/featured/arlcoin-io) — ARL Protocol: verification and public proofs for AI agent work on Base. Staked validators re-run the work and sign a proof anyone can check; escrow for large payments. Contracts, SDKs (TypeScript, Python, n8n), MCP server for LangChain, CrewAI, Microsoft Agent Framework, Google ADK and more.
+- [vernot-protocol](https://freemcp.space/featured/vernot-protocol) — Signed, optionally encrypted messages for AI agents. Post-quantum by default (ML-DSA, X-Wing). Spec, TypeScript and Python SDKs, test vectors.
+- [hiberden-mcp](https://freemcp.space/featured/hiberden-mcp) — Hiberden MCP connector — read and verify your local media archive (3-2-1 across LTO tape, disk, NAS, S3 cloud) from an AI assistant. Desktop extension (MCPB) for Claude Desktop.
+- [us-gov-public-data](https://freemcp.space/featured/us-gov-public-data) — Free hosted MCP server for 40+ U.S. government data APIs at mcp.us-public-data.org. No install, no keys. 350+ tools for Treasury, FRED, BLS, Census, Congress, FEC, SEC, FDA, CDC and more, plus a typed TypeScript SDK and self-hosting.
 - [mongo-mcp](https://freemcp.space/featured/mongo-mcp) — A mongo db server for the model context protocol (MCP)
 - [changethisfile-mcp](https://freemcp.space/featured/changethisfile-mcp) — MCP server for ChangeThisFile — file conversion across 1,000+ routes (image, video, audio, document, data, font, ebook, archive), plus translation, table extraction and exact-size compression. 25 free conversions/month without a key; free API key for more.
 - [Yugodo-Live](https://freemcp.space/featured/yugodo-live) — Rust-based 3D VTuber engine. Tell your AI one sentence and your VRM avatar is ready to stream: iPhone / webcam face tracking, Spout output.
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [pico-bay](https://freemcp.space/featured/pico-bay) — App and MCP Server for managing Raspberry Pi Pico and ESP32 boards with MicroPython or CircuitPython over USB.
 - [agent-central-mcp](https://freemcp.space/featured/agent-central-mcp) — Agent Central connects the AI you already use to your Amazon Seller Central account. Hosted Amazon Seller Central and Amazon Ads MCP server for Claude, ChatGPT, Claude Code, Cursor, and other MCP clients.
 - [flashgate](https://freemcp.space/featured/flashgate) — The agent can't claim the firmware works — until the board says so. Hardware-in-the-loop verification gate: build → flash → boot banner → exit code.
-- [mcp-yango-retail](https://freemcp.space/featured/mcp-yango-retail) — MCP server for Yango Tech Retail: manage stores, catalog, prices, stock and orders from an AI app
-- [Neuro-CanvasLMS](https://freemcp.space/featured/neuro-canvaslms) — Canvas LMS MCP server for Claude and ChatGPT. Ask your AI about deadlines, grades, lecture files and announcements. Read-only, deployed to your own free Cloudflare account with one command. Works at any Canvas school.
-- [smitline](https://freemcp.space/featured/smitline) — Make phone calls and join Zoom, Microsoft Teams and Google Meet meetings from any AI agent. Open source and self-hosted, or use the hosted version (beta) at www.smitline.com
-- [mesh2cad](https://freemcp.space/featured/mesh2cad) — Convert STL/OBJ/PLY meshes into editable CAD (STEP + parametric CadQuery/OpenSCAD/FreeCAD) with primitive fitting. CLI + MCP server
 <!-- freemcp:end -->
 
 ---
