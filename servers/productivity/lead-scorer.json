@@ -1,0 +1,16 @@
+{
+  "name": "Lead Scorer",
+  "description": "Hosted OAuth MCP for searching workspace companies, organizing CRM lists, scoring prospects, and preparing outreach drafts.",
+  "git_url": "https://github.com/nymphar-ai/lead-scorer-plugin",
+  "author_github": "nymphar-ai",
+  "category": "productivity",
+  "tags": [
+    "crm",
+    "lead-scoring",
+    "oauth",
+    "sales"
+  ],
+  "homepage": "https://lead-scorer.com/mcp-server",
+  "license": "UNLICENSED",
+  "status": "active"
+}
