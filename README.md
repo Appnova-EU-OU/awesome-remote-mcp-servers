@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [mcp-server-box-remote](https://freemcp.space/featured/mcp-server-box-remot) — Securely connect AI agents to your enterprise content in Box
+- [mcp-broker](https://freemcp.space/featured/mcp-broker-2) — One host and one port for many MCP servers: browsers, devices, simulators and stdio tools.
+- [laserpdf](https://freemcp.space/featured/laserpdf) — Lightweight PDF viewer and editor for Windows: edit text, sign, redact, OCR, tables to Excel. Offline, with a built-in MCP server.
+- [superpdf](https://freemcp.space/featured/superpdf) — A PDF reader, CLI and MCP server that run on your computer: tables, charts, headings and scans to Markdown, HTML or JSON.
 - [arlcoin.io](https://freemcp.space/featured/arlcoin-io) — ARL Protocol: verification and public proofs for AI agent work on Base. Staked validators re-run the work and sign a proof anyone can check; escrow for large payments. Contracts, SDKs (TypeScript, Python, n8n), MCP server for LangChain, CrewAI, Microsoft Agent Framework, Google ADK and more.
 - [vernot-protocol](https://freemcp.space/featured/vernot-protocol) — Signed, optionally encrypted messages for AI agents. Post-quantum by default (ML-DSA, X-Wing). Spec, TypeScript and Python SDKs, test vectors.
 - [hiberden-mcp](https://freemcp.space/featured/hiberden-mcp) — Hiberden MCP connector — read and verify your local media archive (3-2-1 across LTO tape, disk, NAS, S3 cloud) from an AI assistant. Desktop extension (MCPB) for Claude Desktop.
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [glongus-mcp](https://freemcp.space/featured/glongus-mcp) — Let your agent buy and sell physical goods, with escrow and shipping. MCP server for the Glongus marketplace.
 - [apirro-mcp](https://freemcp.space/featured/apirro-mcp) — Apirro MCP Server — Infrastructure layer for agentic commerce and AI readiness scanning.
 - [mcp-confluent](https://freemcp.space/featured/mcp-confluent) — Confluent integration to interact with Confluent Kafka and Confluent Cloud REST APIs.
-- [itu-mcp](https://freemcp.space/featured/itu-mcp) — İTÜ Ninova + OBS’yi Claude, Cursor ve Codex’e bağlayan yerel MCP sunucusu. Ders, ödev, not, transkript ve daha fazlası.
-- [pico-bay](https://freemcp.space/featured/pico-bay) — App and MCP Server for managing Raspberry Pi Pico and ESP32 boards with MicroPython or CircuitPython over USB.
-- [agent-central-mcp](https://freemcp.space/featured/agent-central-mcp) — Agent Central connects the AI you already use to your Amazon Seller Central account. Hosted Amazon Seller Central and Amazon Ads MCP server for Claude, ChatGPT, Claude Code, Cursor, and other MCP clients.
-- [flashgate](https://freemcp.space/featured/flashgate) — The agent can't claim the firmware works — until the board says so. Hardware-in-the-loop verification gate: build → flash → boot banner → exit code.
 <!-- freemcp:end -->
 
 ---
