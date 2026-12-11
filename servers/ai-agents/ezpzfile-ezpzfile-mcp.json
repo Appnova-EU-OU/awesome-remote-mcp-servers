@@ -1,0 +1,17 @@
+{
+  "name": "ezpzfile-mcp",
+  "description": "File tools for AI agents, 12 tools. Inspect, edit and fill HWP, DOCX, PDF, AI, SVG and PSD; one file per row of a list; redact PDFs; read and print CAD (DWG, DXF, JWW); find the font in a picture; convert and check. Runs locally, nothing uploaded.",
+  "git_url": "https://github.com/ezpzfile/ezpzfile-mcp",
+  "author_github": "ezpzfile",
+  "category": "ai-agents",
+  "tags": [
+    "aiagents",
+    "cad",
+    "claudecode",
+    "cursor",
+    "documentautomation"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://ezpzfile.com/mcp"
+}
