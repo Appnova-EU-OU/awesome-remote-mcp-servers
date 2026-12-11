@@ -1,0 +1,17 @@
+{
+  "name": "doc-extract-mcp",
+  "description": "MCP server that gives an AI assistant deterministic document tooling: PDF/text reading, chunking, JSON Schema validation, structured output — path-confined, fully tested",
+  "git_url": "https://github.com/koraynar/doc-extract-mcp",
+  "author_github": "koraynar",
+  "category": "ai-agents",
+  "tags": [
+    "claude",
+    "claudedesktop",
+    "documentextraction",
+    "jsonschema",
+    "mcp"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://github.com/koraynar"
+}
