@@ -1,0 +1,17 @@
+{
+  "name": "privatools-mcp",
+  "description": "MCP server for PrivaTools: privacy-first PDF, image, document and media tools for AI assistants. MIT-licensed client.",
+  "git_url": "https://github.com/ethereaglehq/privatools-mcp",
+  "author_github": "ethereaglehq",
+  "category": "media",
+  "tags": [
+    "fileconversion",
+    "geminicliextension",
+    "mcp",
+    "mcpserver",
+    "modelcontextprotocol"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://privatools.me/mcp"
+}
