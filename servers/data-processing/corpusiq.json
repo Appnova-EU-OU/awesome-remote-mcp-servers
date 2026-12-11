@@ -1,0 +1,17 @@
+{
+  "name": "CorpusIQ",
+  "description": "Hosted, read-only MCP server that answers business questions from 40+ connected sources (QuickBooks, Shopify, Stripe, HubSpot, GA4, Google Ads, Meta Ads, Slack) with a cited source for every figure.",
+  "git_url": "https://github.com/CorpusIQ/corpusiq-docs",
+  "homepage": "https://www.corpusiq.io/",
+  "author_github": "CorpusIQ",
+  "category": "data-processing",
+  "tags": [
+    "business-data",
+    "analytics",
+    "accounting",
+    "ecommerce",
+    "ads"
+  ],
+  "license": "Proprietary",
+  "status": "active"
+}
