@@ -1,0 +1,18 @@
+{
+  "name": "TokPortal",
+  "description": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers.",
+  "git_url": "https://github.com/tokportal/tokportal-mcp",
+  "author_github": "tokportal",
+  "category": "media",
+  "tags": [
+    "social-media",
+    "tiktok",
+    "instagram",
+    "scheduling",
+    "analytics"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "npm_package": "tokportal-mcp",
+  "homepage": "https://developers.tokportal.com/mcp"
+}
