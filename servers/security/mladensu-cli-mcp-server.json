@@ -1,0 +1,16 @@
+{
+  "name": "cli-mcp-server",
+  "description": "Command line interface for MCP clients with secure execution and customizable security policies",
+  "git_url": "https://github.com/MladenSU/cli-mcp-server",
+  "author_github": "MladenSU",
+  "category": "security",
+  "tags": [
+    "cli",
+    "command",
+    "line",
+    "interface",
+    "clients"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
