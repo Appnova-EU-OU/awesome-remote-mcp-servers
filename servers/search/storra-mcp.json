@@ -1,0 +1,11 @@
+{
+  "name": "Storra MCP",
+  "description": "Two hosted, read-only MCP servers for finding real charity stories: Storra for Creators (https://mcp.getstorra.com/creators?src=appnova-eu-ou-awesome-remote-mcp-servers) returns stories a creator could make content about, with the brief; Storra for Brands (https://mcp.getstorra.com/brands?src=appnova-eu-ou-awesome-remote-mcp-servers) returns stories a brand could fund as a cause-marketing campaign. Streamable HTTP, no sign-in.",
+  "git_url": "https://github.com/storra-eng/storra-mcp",
+  "author_github": "storra-eng",
+  "category": "search",
+  "tags": ["charity", "nonprofit", "creators", "brands", "cause-marketing", "remote", "read-only"],
+  "homepage": "https://github.com/storra-eng/storra-mcp",
+  "license": "MIT",
+  "status": "active"
+}
