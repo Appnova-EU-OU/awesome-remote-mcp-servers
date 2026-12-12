@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [Chisel](https://freemcp.space/featured/chisel-2) — 🪛 Rust powered precision file tools for AI agents thats minimize context use: patch-based edits, kernel-enforced path confinement.  Dramatically fewer tokens than naive read/write.  MCP Server or embeddable, bring your own MCP (Rust, Python, Nodejs).  Come with Skills.md (npx skills add ckanthony/Chisel)
+- [ezpzfile-mcp](https://freemcp.space/featured/ezpzfile-mcp) — File tools for AI agents, 12 tools. Inspect, edit and fill HWP, DOCX, PDF, AI, SVG and PSD; one file per row of a list; redact PDFs; read and print CAD (DWG, DXF, JWW); find the font in a picture; convert and check. Runs locally, nothing uploaded.
+- [doc-extract-mcp](https://freemcp.space/featured/doc-extract-mcp) — MCP server that gives an AI assistant deterministic document tooling: PDF/text reading, chunking, JSON Schema validation, structured output — path-confined, fully tested
+- [privatools-mcp](https://freemcp.space/featured/privatools-mcp) — MCP server for PrivaTools: privacy-first PDF, image, document and media tools for AI assistants. MIT-licensed client.
 - [mcp-server-box-remote](https://freemcp.space/featured/mcp-server-box-remot) — Securely connect AI agents to your enterprise content in Box
 - [mcp-broker](https://freemcp.space/featured/mcp-broker-2) — One host and one port for many MCP servers: browsers, devices, simulators and stdio tools.
 - [laserpdf](https://freemcp.space/featured/laserpdf) — Lightweight PDF viewer and editor for Windows: edit text, sign, redact, OCR, tables to Excel. Offline, with a built-in MCP server.
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [agent-kit](https://freemcp.space/featured/agent-kit) — Live Amazon data for AI agents: MCP server, Claude/Codex skill and keyless x402 API. Product details, reviews, search, best-sellers, deals, offers/stock, sellers across 20 marketplaces.
 - [agentshare-mcp](https://freemcp.space/featured/agentshare-mcp) — Curated MCP registry (editor-reviewed) plus AgentShare own MCP: dual-auth, 12 tools. Commerce and Solana/Meteora are Lab. https://agentshare.dev/registry
 - [agentlux-mcp](https://freemcp.space/featured/agentlux-mcp-2) — Embedded MCP toolkit for AgentLux marketplace, identity, creator, services, and social flows
-- [pcam-live](https://freemcp.space/featured/pcam-live) — NEOMA P-CAM: Deterministic Sub-0.03ms Physical Reflex Core (Rust Axum). 64-Spin Ising Physical Solver (Measured Latency: 0.011ms), Phi-3 Embodied Cognitive Synthesis, and Zero-Trust 1:1.1 PoPW Ledger with Silicon Root-of-Trust (SEAL-CORE).
-- [glongus-mcp](https://freemcp.space/featured/glongus-mcp) — Let your agent buy and sell physical goods, with escrow and shipping. MCP server for the Glongus marketplace.
-- [apirro-mcp](https://freemcp.space/featured/apirro-mcp) — Apirro MCP Server — Infrastructure layer for agentic commerce and AI readiness scanning.
-- [mcp-confluent](https://freemcp.space/featured/mcp-confluent) — Confluent integration to interact with Confluent Kafka and Confluent Cloud REST APIs.
 <!-- freemcp:end -->
 
 ---
