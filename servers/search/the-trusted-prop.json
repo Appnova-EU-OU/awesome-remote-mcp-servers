@@ -1,0 +1,17 @@
+{
+  "name": "The Trusted Prop",
+  "description": "Search dated prop firm rules, compare account challenges, review trader reports and calculate consistency, drawdown and profit splits. Hosted at https://thetrustedprop.com/mcp over Streamable HTTP. No sign-in required.",
+  "git_url": "https://github.com/TheTrustedProp/prop-firm-research-mcp",
+  "author_github": "TheTrustedProp",
+  "homepage": "https://thetrustedprop.com/ai",
+  "category": "search",
+  "tags": [
+    "prop-firms",
+    "finance",
+    "research",
+    "trading",
+    "calculators"
+  ],
+  "license": "Proprietary hosted service",
+  "status": "active"
+}
