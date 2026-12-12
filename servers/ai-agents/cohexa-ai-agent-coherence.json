@@ -1,0 +1,17 @@
+{
+  "name": "agent-coherence",
+  "description": "The coordination layer for Multiplayer AI",
+  "git_url": "https://github.com/Cohexa-ai/agent-coherence",
+  "author_github": "Cohexa-ai",
+  "category": "ai-agents",
+  "tags": [
+    "agentmemory",
+    "aiagent",
+    "aiagents",
+    "cachecoherence",
+    "claudecode"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://agent-coherence.dev/"
+}
