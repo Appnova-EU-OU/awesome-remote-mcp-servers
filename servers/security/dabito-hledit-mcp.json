@@ -1,0 +1,16 @@
+{
+  "name": "hledit-mcp",
+  "description": "MCP server for hledit hash-anchored file edits. Rejects stale writes before they happen for standard MCP clients.",
+  "git_url": "https://github.com/dabito/hledit-mcp",
+  "author_github": "dabito",
+  "category": "security",
+  "tags": [
+    "aiagent",
+    "claudecode",
+    "claudedesktop",
+    "codingagents",
+    "contextsafe"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
