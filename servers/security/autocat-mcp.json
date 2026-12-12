@@ -1,0 +1,13 @@
+{
+  "name": "autocat-mcp",
+  "description": "Read-only Solana token risk scanner: paste a contract address and get a green, yellow or red verdict with the reasons, covering mint and freeze authority, holder concentration, bundle and sniper share, liquidity and wash-trade patterns. Ships 176 free tools behind the same server, needs no wallet connection and no API key.",
+  "git_url": "https://github.com/ij8055563-wq/Autocat-mec",
+  "npm_package": "autocat-mcp",
+  "homepage": "https://autocatsol.com/mcp.html",
+  "author_github": "ij8055563-wq",
+  "category": "security",
+  "tags": ["solana", "token-security", "rug-pull", "onchain", "read-only"],
+  "env_keys": [],
+  "license": "MIT",
+  "status": "active"
+}
