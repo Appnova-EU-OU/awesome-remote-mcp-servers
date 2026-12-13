@@ -1,0 +1,16 @@
+{
+  "name": "yandex-workspace-mcp",
+  "description": "MCP server for Yandex Disk & Wiki — security-first, read-only by default, audit-logged",
+  "git_url": "https://github.com/denis-samatov/yandex-workspace-mcp",
+  "author_github": "denis-samatov",
+  "category": "security",
+  "tags": [
+    "llmtools",
+    "mcp",
+    "mcpserver",
+    "modelcontextprotocol",
+    "python"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
