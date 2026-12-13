@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [cli-mcp-server](https://freemcp.space/featured/cli-mcp-server) — Command line interface for MCP clients with secure execution and customizable security policies
+- [agent-coherence](https://freemcp.space/featured/agent-coherence) — The coordination layer for Multiplayer AI
+- [hledit-mcp](https://freemcp.space/featured/hledit-mcp) — MCP server for hledit hash-anchored file edits. Rejects stale writes before they happen for standard MCP clients.
+- [convertica-mcp](https://freemcp.space/featured/convertica-mcp) — MCP server for convertica.net: convert PDF, Word, Excel, PowerPoint, EPUB, HEIC and images from Claude, Cursor or any MCP client
 - [Chisel](https://freemcp.space/featured/chisel-2) — 🪛 Rust powered precision file tools for AI agents thats minimize context use: patch-based edits, kernel-enforced path confinement.  Dramatically fewer tokens than naive read/write.  MCP Server or embeddable, bring your own MCP (Rust, Python, Nodejs).  Come with Skills.md (npx skills add ckanthony/Chisel)
 - [ezpzfile-mcp](https://freemcp.space/featured/ezpzfile-mcp) — File tools for AI agents, 12 tools. Inspect, edit and fill HWP, DOCX, PDF, AI, SVG and PSD; one file per row of a list; redact PDFs; read and print CAD (DWG, DXF, JWW); find the font in a picture; convert and check. Runs locally, nothing uploaded.
 - [doc-extract-mcp](https://freemcp.space/featured/doc-extract-mcp) — MCP server that gives an AI assistant deterministic document tooling: PDF/text reading, chunking, JSON Schema validation, structured output — path-confined, fully tested
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [moysklad-mcp-ru](https://freemcp.space/featured/moysklad-mcp-ru) — MCP-сервер для МойСклад (JSON API 1.2): остатки, товары, заказы, документы, отчёты и запись документов через safety-гейт. Schema-driven, мультикабинет, поиск по-русски. | MCP server for the MoySklad JSON API.
 - [rigshare-mcp](https://freemcp.space/featured/rigshare-mcp) — Model Context Protocol server for RIGShare — browse construction equipment and Robotics & AI hardware rentals from any MCP-compatible AI agent. Also recruits equipment owners.
 - [trendyol-seller-mcp](https://freemcp.space/featured/trendyol-seller-mcp) — Unofficial MCP server for the Trendyol Marketplace seller API — store ops via an AI assistant: products, orders, customer Q&A, stock/price. Write operations env-guarded; PII redacted by default
-- [amazon-orders-mcp](https://freemcp.space/featured/amazon-orders-mcp) — An MCP server for Amazon order history, line items, and transactions, built on amazon-orders
-- [agent-kit](https://freemcp.space/featured/agent-kit) — Live Amazon data for AI agents: MCP server, Claude/Codex skill and keyless x402 API. Product details, reviews, search, best-sellers, deals, offers/stock, sellers across 20 marketplaces.
-- [agentshare-mcp](https://freemcp.space/featured/agentshare-mcp) — Curated MCP registry (editor-reviewed) plus AgentShare own MCP: dual-auth, 12 tools. Commerce and Solana/Meteora are Lab. https://agentshare.dev/registry
-- [agentlux-mcp](https://freemcp.space/featured/agentlux-mcp-2) — Embedded MCP toolkit for AgentLux marketplace, identity, creator, services, and social flows
 <!-- freemcp:end -->
 
 ---
