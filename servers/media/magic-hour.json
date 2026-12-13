@@ -1,0 +1,11 @@
+{
+  "name": "Magic Hour",
+  "description": "Turn a script or still image into a short video, try a different visual style, or start the next shot from the last frame. Edit images, sync lips to a recording, and generate speech or music. Connect at https://mcp.magichour.ai/ with OAuth or a Magic Hour API key. Generation uses credits.",
+  "git_url": "https://github.com/magichourhq/magic-hour-mcp",
+  "homepage": "https://magichour.ai/mcp",
+  "author_github": "magichourhq",
+  "category": "media",
+  "tags": ["video-generation", "image-editing", "lip-sync", "text-to-speech", "music"],
+  "license": "Apache-2.0",
+  "status": "active"
+}
