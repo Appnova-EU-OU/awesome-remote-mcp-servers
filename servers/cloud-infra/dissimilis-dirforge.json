@@ -1,0 +1,17 @@
+{
+  "name": "DirForge",
+  "description": "Simple, yet useful read-only directory browsing web app",
+  "git_url": "https://github.com/Dissimilis/DirForge",
+  "author_github": "Dissimilis",
+  "category": "cloud-infra",
+  "tags": [
+    "docker",
+    "filebrowser",
+    "filesharing",
+    "homelab",
+    "mcp"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://dirforge.zenforge.eu/"
+}
