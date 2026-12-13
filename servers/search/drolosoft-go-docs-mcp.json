@@ -1,0 +1,17 @@
+{
+  "name": "go-docs-mcp",
+  "description": "📄🐹⚡ Go MCP server that lets your AI read documents: PDF, DOCX, XLSX, PPTX, ODT, EPUB, HTML, RTF, Markdown, CSV, Jupyter and images, with OCR, search, tables and paging. 13 read-only tools, one binary, Homebrew and Claude Code marketplace.",
+  "git_url": "https://github.com/drolosoft/go-docs-mcp",
+  "author_github": "drolosoft",
+  "category": "search",
+  "tags": [
+    "claude",
+    "claudecode",
+    "cli",
+    "documents",
+    "docx"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://drolosoft.com/go-docs-mcp.html"
+}
