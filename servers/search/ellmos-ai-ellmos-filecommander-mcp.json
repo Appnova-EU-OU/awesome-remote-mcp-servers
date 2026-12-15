@@ -1,0 +1,17 @@
+{
+  "name": "ellmos-filecommander-mcp",
+  "description": "Local filesystem MCP server with 50 tools: safe delete, process management, interactive sessions, async search, OCR, ZIP, Markdown/PDF export, and cloud-lock-safe operations.",
+  "git_url": "https://github.com/ellmos-ai/ellmos-filecommander-mcp",
+  "author_github": "ellmos-ai",
+  "category": "search",
+  "tags": [
+    "agentframework",
+    "aitools",
+    "asyncsearch",
+    "claude",
+    "cloudlock"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://www.npmjs.com/package/ellmos-filecommander-mcp"
+}
