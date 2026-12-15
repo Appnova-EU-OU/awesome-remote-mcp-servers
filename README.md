@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [fast-filesystem-mcp](https://freemcp.space/featured/fast-filesystem-mcp) — A high-performance Model Context Protocol (MCP) server that provides secure filesystem access for Claude and other AI assistants.
+- [mcp-file-merger](https://freemcp.space/featured/mcp-file-merger) — MCP server for merging multiple files into one
+- [ellmos-filecommander-mcp](https://freemcp.space/featured/ellmos-filecommander) — Local filesystem MCP server with 50 tools: safe delete, process management, interactive sessions, async search, OCR, ZIP, Markdown/PDF export, and cloud-lock-safe operations.
+- [hai-browser](https://freemcp.space/featured/hai-browser) — MCP server and VS Code extension letting Claude Code, Codex, and Gemini CLI drive VS Code's integrated browser over CDP with action-safety checks.
 - [mcp-file-tools](https://freemcp.space/featured/mcp-file-tools) — MCP server for file operations on non-UTF-8 text: detects the encoding from the bytes, hands the model UTF-8, and writes back in the original encoding with BOM and CRLF/LF intact. 24 encodings — Cyrillic/CP1251, CP1252, KOI8, ISO-8859, UTF-16, GBK/GB18030.
 - [go-docs-mcp](https://freemcp.space/featured/go-docs-mcp) — 📄🐹⚡ Go MCP server that lets your AI read documents: PDF, DOCX, XLSX, PPTX, ODT, EPUB, HTML, RTF, Markdown, CSV, Jupyter and images, with OCR, search, tables and paging. 13 read-only tools, one binary, Homebrew and Claude Code marketplace.
 - [DirForge](https://freemcp.space/featured/dirforge) — Simple, yet useful read-only directory browsing web app
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [melbis-shop](https://freemcp.space/featured/melbis-shop) — Self-hosted e-commerce platform with an AI agent on staff: Windows back-office, PHP storefront, MCP server with per-command permissions.
 - [marktplaats-mcp](https://freemcp.space/featured/marktplaats-mcp) — MCP server for Marktplaats.nl: search, monitor and send messages or biddings on Dutch/Belgian listings from any AI agent
 - [google-ecommerce-mcp](https://freemcp.space/featured/google-ecommerce-mcp) — MCP server for online shops and agencies: GA4, Search Console, Merchant Center, Tag Manager, Google Ads, Meta Ads, ChatGPT Ads. Multi-client, read-only by default, controlled writes (plan, approval, audit, rollback).
-- [tracepass-mcp-server](https://freemcp.space/featured/tracepass-mcp-server) — Model Context Protocol server for TracePass — the EU Digital Product Passport platform
-- [mcp-ecommerce-platform-profiler](https://freemcp.space/featured/mcp-ecommerce-platfo) — Detect the ecommerce platform, payment providers and catalogue size behind a storefront.
-- [mcp-cn-commerce](https://freemcp.space/featured/mcp-cn-commerce) — 中国电商 MCP 连接器：8 个平台、155 个已注册工具。开源标准版，含能力矩阵与实际工程验收记录；真实商家联调状态逐项公开。Chinese commerce MCP connectors with documented capabilities and validation status.
-- [marketplaces-mcp-ru](https://freemcp.space/featured/marketplaces-mcp-ru) — MCP-сервер для кабинетов Wildberries, Ozon, Яндекс Маркета и Авито: продажи, заказы, остатки, цены, финансы, отзывы через API напрямую, без браузера. 1022 метода schema-driven, safety-гейт на запись. | MCP server for Wildberries, Ozon, Yandex Market and Avito seller APIs. Open-source MIT.
 <!-- freemcp:end -->
 
 ---
