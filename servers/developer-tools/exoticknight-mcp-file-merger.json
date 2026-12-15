@@ -1,0 +1,16 @@
+{
+  "name": "mcp-file-merger",
+  "description": "MCP server for merging multiple files into one",
+  "git_url": "https://github.com/exoticknight/mcp-file-merger",
+  "author_github": "exoticknight",
+  "category": "developer-tools",
+  "tags": [
+    "file",
+    "merger",
+    "merging",
+    "multiple",
+    "files"
+  ],
+  "license": "Apache-2.0",
+  "status": "active"
+}
