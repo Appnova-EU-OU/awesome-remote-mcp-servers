@@ -1,0 +1,17 @@
+{
+  "name": "hai-browser",
+  "description": "MCP server and VS Code extension letting Claude Code, Codex, and Gemini CLI drive VS Code's integrated browser over CDP with action-safety checks.",
+  "git_url": "https://github.com/SnapBlock/hai-browser",
+  "author_github": "SnapBlock",
+  "category": "ai-agents",
+  "tags": [
+    "aiagents",
+    "browserautomation",
+    "cdp",
+    "claudecode",
+    "mcp"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://marketplace.visualstudio.com/items?itemName=hai-browser.hai-browser"
+}
