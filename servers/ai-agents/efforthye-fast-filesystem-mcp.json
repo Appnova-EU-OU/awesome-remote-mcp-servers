@@ -1,0 +1,17 @@
+{
+  "name": "fast-filesystem-mcp",
+  "description": "A high-performance Model Context Protocol (MCP) server that provides secure filesystem access for Claude and other AI assistants.",
+  "git_url": "https://github.com/efforthye/fast-filesystem-mcp",
+  "author_github": "efforthye",
+  "category": "ai-agents",
+  "tags": [
+    "aiassistant",
+    "aitools",
+    "anthropic",
+    "automation",
+    "backup"
+  ],
+  "license": "Apache-2.0",
+  "status": "active",
+  "homepage": "https://fast-filesystem-mcp.vercel.app"
+}
