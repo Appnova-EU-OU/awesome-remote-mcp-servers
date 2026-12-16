@@ -1,0 +1,17 @@
+{
+  "name": "conv2pdf-mcp",
+  "description": "Official MCP server for the Conv2pdf API: an AI assistant converts Office documents, images and e-books to PDF, and merges, compresses or protects the PDFs of your computer. Hosted in the EU (France).",
+  "git_url": "https://github.com/jamalofski/conv2pdf-mcp",
+  "author_github": "jamalofski",
+  "category": "media",
+  "tags": [
+    "agentskills",
+    "claudecodeplugin",
+    "claudeskills",
+    "conv2pdf",
+    "mcp"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://conv2pdf.com/en/api/"
+}
