@@ -1,0 +1,22 @@
+{
+  "name": "USPS Physical Mail & Handwritten Letters MCP",
+  "description": "Zero-API-key hosted Streamable HTTP (https://mcpmails.com/mcp/physical) and stdio MCP server with 17 tools for sending real USPS First-Class letters ($2.49), Handwritten Letters in windowless envelopes with Forever stamps ($5.99), Certified Mail with Electronic Return Receipt ($12.99), photo postcards ($1.99), and EDDM drops via 1-click Stripe Checkout or HTTP x402 Base USDC.",
+  "git_url": "https://github.com/FlicLabs/usps-mail-mcp",
+  "homepage": "https://mcpmails.com/physical",
+  "author_github": "FlicLabs",
+  "category": "communication",
+  "tags": [
+    "usps",
+    "physical-mail",
+    "certified-mail",
+    "handwritten-letters",
+    "postcards",
+    "eddm",
+    "x402",
+    "stripe",
+    "streamable-http",
+    "no-auth"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
