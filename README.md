@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [ai-distiller](https://freemcp.space/featured/ai-distiller) — AI Distiller is ultra‑fast, open‑source tool for intelligently extracting only the essential public APIs, types, and structure from large codebases. Compresses 90–98% of code into AI‑friendly context, integrates via CLI or MCP, supports 12+ languages, and AI prompt workflows for cleaner, cost‑effective AI development.
+- [box-mcp-server](https://freemcp.space/featured/box-mcp-server) — A Box model context protocol server to search, read and access files
+- [gurupdf-mcp](https://freemcp.space/featured/gurupdf-mcp) — Free MCP server to convert, compress & merge PDFs and 100+ file formats (Word, Excel, images, ebooks) from Claude, Cursor, VS Code & any AI agent. Powered by GuruPDF.
+- [text_file_read_and_refactor_mcp](https://freemcp.space/featured/text-file-read-and-r) — Token-efficient Python stdio MCP server exposing safe text-file search, reading, and refactoring tools. Tools automatically resolve the file BOM and codepage; edit tools save files with their original encoding and BOM.
 - [fast-filesystem-mcp](https://freemcp.space/featured/fast-filesystem-mcp) — A high-performance Model Context Protocol (MCP) server that provides secure filesystem access for Claude and other AI assistants.
 - [mcp-file-merger](https://freemcp.space/featured/mcp-file-merger) — MCP server for merging multiple files into one
 - [ellmos-filecommander-mcp](https://freemcp.space/featured/ellmos-filecommander) — Local filesystem MCP server with 50 tools: safe delete, process management, interactive sessions, async search, OCR, ZIP, Markdown/PDF export, and cloud-lock-safe operations.
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [genrelay-mcp](https://freemcp.space/featured/genrelay-mcp) — MCP server for video & image generation — use Veo 3.1, Grok Imagine and Nano Banana from Claude Desktop and Cursor
 - [heliofleet-mcp](https://freemcp.space/dashsoumya922/heliofleet-mcp) — Where heliophysics spacecraft are and when they line up: Parker Solar Probe, Solar Orbiter, STEREO and more. MCP server, JSON CLI and Python, from JPL Horizons.
 - [textokit-mcp](https://freemcp.space/featured/textokit-mcp) — MCP server for tienda.textokit.store: 17 pay-per-cal x402 tools on Base plus free catalog and samples
-- [rakuten-mcp](https://freemcp.space/featured/rakuten-mcp) — MCP server for the Rakuten Web Service API. 28 read-only tools across Ichiba (e-commerce), Books, Travel, Recipe, Kobo, and GORA (golf). Bilingual EN/JA tool descriptions.
-- [melbis-shop](https://freemcp.space/featured/melbis-shop) — Self-hosted e-commerce platform with an AI agent on staff: Windows back-office, PHP storefront, MCP server with per-command permissions.
-- [marktplaats-mcp](https://freemcp.space/featured/marktplaats-mcp) — MCP server for Marktplaats.nl: search, monitor and send messages or biddings on Dutch/Belgian listings from any AI agent
-- [google-ecommerce-mcp](https://freemcp.space/featured/google-ecommerce-mcp) — MCP server for online shops and agencies: GA4, Search Console, Merchant Center, Tag Manager, Google Ads, Meta Ads, ChatGPT Ads. Multi-client, read-only by default, controlled writes (plan, approval, audit, rollback).
 <!-- freemcp:end -->
 
 ---
