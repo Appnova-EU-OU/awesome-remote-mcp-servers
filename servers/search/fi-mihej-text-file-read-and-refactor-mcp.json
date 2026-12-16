@@ -1,0 +1,16 @@
+{
+  "name": "text_file_read_and_refactor_mcp",
+  "description": "Token-efficient Python stdio MCP server exposing safe text-file search, reading, and refactoring tools. Tools automatically resolve the file BOM and codepage; edit tools save files with their original encoding and BOM.",
+  "git_url": "https://github.com/FI-Mihej/text_file_read_and_refactor_mcp",
+  "author_github": "FI-Mihej",
+  "category": "search",
+  "tags": [
+    "text",
+    "file",
+    "read",
+    "refactor",
+    "token"
+  ],
+  "license": "Apache-2.0",
+  "status": "active"
+}
