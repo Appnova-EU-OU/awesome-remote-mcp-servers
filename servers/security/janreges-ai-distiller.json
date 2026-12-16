@@ -1,0 +1,16 @@
+{
+  "name": "ai-distiller",
+  "description": "AI Distiller is ultra‑fast, open‑source tool for intelligently extracting only the essential public APIs, types, and structure from large codebases. Compresses 90–98% of code into AI‑friendly context, integrates via CLI or MCP, supports 12+ languages, and AI prompt workflows for cleaner, cost‑effective AI development.",
+  "git_url": "https://github.com/janreges/ai-distiller",
+  "author_github": "janreges",
+  "category": "security",
+  "tags": [
+    "distiller",
+    "ultra",
+    "fast",
+    "open",
+    "source"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
