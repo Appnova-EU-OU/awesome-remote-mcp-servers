@@ -1,0 +1,19 @@
+{
+  "name": "Kling AI (Global) MCP Server",
+  "description": "Official hosted Streamable HTTP OAuth 2.1 MCP server for Kling 3.0 / O1 video generation, Image 4.0 creation, Motion Control, Omni-Reference, and reusable character Elements.",
+  "git_url": "https://github.com/klingai-tech/claude-plugin",
+  "npm_package": "@klingai/plugin-global",
+  "homepage": "https://kling.ai/app/mcp/guide",
+  "author_github": "klingai-tech",
+  "category": "media",
+  "tags": [
+    "video-generation",
+    "image-generation",
+    "kling",
+    "creative",
+    "multimodal",
+    "oauth"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
