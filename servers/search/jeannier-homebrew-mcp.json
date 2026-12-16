@@ -1,0 +1,16 @@
+{
+  "name": "homebrew-mcp",
+  "description": "Homebrew MCP : Comprehensive brew support for installing, upgrading, searching, and maintaining macOS packages.",
+  "git_url": "https://github.com/jeannier/homebrew-mcp",
+  "author_github": "jeannier",
+  "category": "search",
+  "tags": [
+    "homebrew",
+    "comprehensive",
+    "brew",
+    "support",
+    "installing"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
