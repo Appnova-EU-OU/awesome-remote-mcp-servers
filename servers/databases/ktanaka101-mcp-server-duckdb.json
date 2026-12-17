@@ -1,0 +1,14 @@
+{
+  "name": "mcp-server-duckdb",
+  "description": "A Model Context Protocol (MCP) server implementation for DuckDB, providing database interaction capabilities",
+  "git_url": "https://github.com/ktanaka101/mcp-server-duckdb",
+  "author_github": "ktanaka101",
+  "category": "databases",
+  "tags": [
+    "duckdb",
+    "mcp",
+    "mcpserver"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
