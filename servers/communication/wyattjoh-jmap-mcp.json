@@ -1,0 +1,16 @@
+{
+  "name": "jmap-mcp",
+  "description": "A Model Context Protocol (MCP) server that provides tools for interacting with JMAP (JSON Meta Application Protocol) email servers. Built with Deno and using the jmap-jam client library.",
+  "git_url": "https://github.com/wyattjoh/jmap-mcp",
+  "author_github": "wyattjoh",
+  "category": "communication",
+  "tags": [
+    "jmap",
+    "provides",
+    "tools",
+    "interacting",
+    "json"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
