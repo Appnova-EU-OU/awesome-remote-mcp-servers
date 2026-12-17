@@ -1,0 +1,16 @@
+{
+  "name": "md-to-pdf-mcp",
+  "description": "Convert Markdown to professional PDFs with customizable themes - MCP server for Claude Desktop",
+  "git_url": "https://github.com/MarceauSolutions/md-to-pdf-mcp",
+  "author_github": "MarceauSolutions",
+  "category": "productivity",
+  "tags": [
+    "pdf",
+    "convert",
+    "markdown",
+    "professional",
+    "pdfs"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
