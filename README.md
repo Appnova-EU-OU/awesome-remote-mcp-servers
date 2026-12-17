@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [filesystem-mcp](https://freemcp.space/featured/filesystem-mcp) — Filesystem MCP server for AI assistants. Search, read, edit, and manage local files in directories you choose.
+- [homebrew-mcp](https://freemcp.space/featured/homebrew-mcp) — Homebrew MCP : Comprehensive brew support for installing, upgrading, searching, and maintaining macOS packages.
+- [keyhole](https://freemcp.space/featured/keyhole) — MCP server for ChatGPT to read and edit local files on macOS, with recoverable writes and no public port.
+- [conv2pdf-mcp](https://freemcp.space/featured/conv2pdf-mcp) — Official MCP server for the Conv2pdf API: an AI assistant converts Office documents, images and e-books to PDF, and merges, compresses or protects the PDFs of your computer. Hosted in the EU (France).
 - [ai-distiller](https://freemcp.space/featured/ai-distiller) — AI Distiller is ultra‑fast, open‑source tool for intelligently extracting only the essential public APIs, types, and structure from large codebases. Compresses 90–98% of code into AI‑friendly context, integrates via CLI or MCP, supports 12+ languages, and AI prompt workflows for cleaner, cost‑effective AI development.
 - [box-mcp-server](https://freemcp.space/featured/box-mcp-server) — A Box model context protocol server to search, read and access files
 - [gurupdf-mcp](https://freemcp.space/featured/gurupdf-mcp) — Free MCP server to convert, compress & merge PDFs and 100+ file formats (Word, Excel, images, ebooks) from Claude, Cursor, VS Code & any AI agent. Powered by GuruPDF.
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [otipi-mcp](https://freemcp.space/featured/otipi-mcp) — MCP server for Otipi: send and verify SMS, email and OTP codes in Israel from Claude, Cursor and other AI agents. Remote at https://otipi.co.il/mcp or npx otipi-mcp.
 - [notifycx](https://freemcp.space/featured/notifycx) — Official Notify MCP: send transactional email, rehearse sends, verify sending domains (SPF/DKIM), and manage webhooks and logs. `npx -y notifycx-mcp`
 - [k11techlab-selenium-qa-mcp](https://freemcp.space/featured/k11techlab-selenium) — MCP server & Claude Code plugin for Selenium in Python and Java: verified locators, user story to tests, and self-healing locators with an audit trail
-- [moho-studio-mcp](https://freemcp.space/featured/moho-studio-mcp) — Zero-dependency MCP server and Lua 5.4 plugin for live rigging, vector editing, glTF 2.0 export, and CLI rendering in Moho Pro 14.4 (Windows)
-- [genrelay-mcp](https://freemcp.space/featured/genrelay-mcp) — MCP server for video & image generation — use Veo 3.1, Grok Imagine and Nano Banana from Claude Desktop and Cursor
-- [heliofleet-mcp](https://freemcp.space/dashsoumya922/heliofleet-mcp) — Where heliophysics spacecraft are and when they line up: Parker Solar Probe, Solar Orbiter, STEREO and more. MCP server, JSON CLI and Python, from JPL Horizons.
-- [textokit-mcp](https://freemcp.space/featured/textokit-mcp) — MCP server for tienda.textokit.store: 17 pay-per-cal x402 tools on Base plus free catalog and samples
 <!-- freemcp:end -->
 
 ---
