@@ -1,0 +1,28 @@
+{
+  "name": "LinkedCamp MCP",
+  "description": "Official hosted remote MCP server for LinkedCamp: run LinkedIn and email outreach from your AI assistant. Build campaigns and sequences, manage leads, triage the unified inbox and pull reports (133 tools). Streamable HTTP at https://mcp.linkedcamp.com/mcp with OAuth 2.1 + PKCE or an API key. Requires a LinkedCamp Pro or Agency plan.",
+  "git_url": "https://github.com/LinkedCamp/linkedcamp-mcp",
+  "homepage": "https://www.linkedcamp.com/mcp",
+  "author_github": "LinkedCamp",
+  "category": "productivity",
+  "tags": [
+    "linkedin",
+    "outreach",
+    "cold-email",
+    "lead-generation",
+    "sales",
+    "crm",
+    "remote",
+    "oauth",
+    "streamable-http"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "env_keys": [
+    {
+      "key": "LINKEDCAMP_API_KEY",
+      "kind": "client",
+      "description": "Optional LinkedCamp API key sent as X-Api-Key in the MCP client config; OAuth clients can sign in instead."
+    }
+  ]
+}
