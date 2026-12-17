@@ -1,0 +1,16 @@
+{
+  "name": "filesystem-mcp",
+  "description": "Model Context Protocol server for file system operations",
+  "git_url": "https://github.com/LincolnBurrows2017/filesystem-mcp",
+  "author_github": "LincolnBurrows2017",
+  "category": "ai-agents",
+  "tags": [
+    "aitools",
+    "claude",
+    "filesystem",
+    "mcp",
+    "python"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
