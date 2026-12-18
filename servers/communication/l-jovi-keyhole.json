@@ -1,0 +1,17 @@
+{
+  "name": "keyhole",
+  "description": "MCP server for ChatGPT to read and edit local files on macOS, with recoverable writes and no public port.",
+  "git_url": "https://github.com/L-Jovi/keyhole",
+  "author_github": "L-Jovi",
+  "category": "communication",
+  "tags": [
+    "aisafety",
+    "chatgpt",
+    "chatgptplugin",
+    "cli",
+    "developermode"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://github.com/L-Jovi/keyhole#readme"
+}
