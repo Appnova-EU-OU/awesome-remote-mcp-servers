@@ -1,0 +1,19 @@
+{
+  "name": "PlugMCP directory MCP",
+  "description": "Searches the PlugMCP directory of MCP servers and agent skills, compares servers, lists recently added servers, and returns the install config for the MCP client.",
+  "git_url": "https://github.com/plugmcp-ai/plugmcp-mcp",
+  "npm_package": "plugmcp-mcp",
+  "homepage": "https://plugmcp.ai/directory-mcp",
+  "author_github": "plugmcp-ai",
+  "category": "search",
+  "tags": ["search", "mcp", "directory", "discovery", "agent-skills"],
+  "env_keys": [
+    {
+      "key": "PLUGMCP_API_KEY",
+      "kind": "optional",
+      "description": "Optional free pb_live_ key from https://plugmcp.ai/app that raises rate limits"
+    }
+  ],
+  "license": "MIT",
+  "status": "active"
+}
