@@ -1,0 +1,17 @@
+{
+  "name": "transfa",
+  "description": "WeTransfer for agents. Dead-simple file sharing CLI for AI agents and developers.",
+  "git_url": "https://github.com/colapsis/transfa",
+  "author_github": "colapsis",
+  "category": "ai-agents",
+  "tags": [
+    "cicd",
+    "cli",
+    "devops",
+    "filesharing",
+    "filetransfer"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://transfa.sh"
+}
