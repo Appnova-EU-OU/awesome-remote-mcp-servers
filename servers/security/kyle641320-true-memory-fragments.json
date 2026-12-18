@@ -1,0 +1,17 @@
+{
+  "name": "true-memory-fragments",
+  "description": "Catch stale edits across files in multi-agent coding. TMF tracks dependency changes, offers write checks for OpenClaw and Claude Code, and serves code queries over MCP.",
+  "git_url": "https://github.com/kyle641320/true-memory-fragments",
+  "author_github": "kyle641320",
+  "category": "security",
+  "tags": [
+    "agentmemory",
+    "claudecode",
+    "codegraph",
+    "codingagents",
+    "developertools"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://github.com/kyle641320/true-memory-fragments#choose-an-integration"
+}
