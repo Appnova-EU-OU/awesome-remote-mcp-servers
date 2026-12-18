@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [jmap-mcp](https://freemcp.space/featured/jmap-mcp) — A Model Context Protocol (MCP) server that provides tools for interacting with JMAP (JSON Meta Application Protocol) email servers. Built with Deno and using the jmap-jam client library.
+- [mcp-server-duckdb](https://freemcp.space/featured/mcp-server-duckdb) — A Model Context Protocol (MCP) server implementation for DuckDB, providing database interaction capabilities
+- [md-to-pdf-mcp](https://freemcp.space/featured/md-to-pdf-mcp) — Convert Markdown to professional PDFs with customizable themes - MCP server for Claude Desktop
+- [filesystem-mcp](https://freemcp.space/featured/filesystem-mcp-2) — Model Context Protocol server for file system operations
 - [filesystem-mcp](https://freemcp.space/featured/filesystem-mcp) — Filesystem MCP server for AI assistants. Search, read, edit, and manage local files in directories you choose.
 - [homebrew-mcp](https://freemcp.space/featured/homebrew-mcp) — Homebrew MCP : Comprehensive brew support for installing, upgrading, searching, and maintaining macOS packages.
 - [keyhole](https://freemcp.space/featured/keyhole) — MCP server for ChatGPT to read and edit local files on macOS, with recoverable writes and no public port.
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [proxy-toolkit-mcp](https://freemcp.space/featured/proxy-toolkit-mcp) — Reviewed proxy guides, tested configuration templates and bounded diagnostics for MCP clients.
 - [global-executables](https://freemcp.space/featured/global-executables) — A public cross-ecosystem dataset of executable names, continuously collected from package ecosystems and exposed to AI agents via MCP.
 - [k11techlab-performance-qa-mcp](https://freemcp.space/featured/k11techlab-performan) — MCP server & CI tool for load and performance testing as release evidence: API flows as load scenarios, per-endpoint SLOs, statistically significant regressions, k6 or builtin engine, guardrails
-- [diogenes-database-intelligence-mcp](https://freemcp.space/featured/diogenes-database-in) — 12 deterministic database intelligence, AST SQL & schema reliability tools: natural language to SQL synthesizer, AST SQL injection & tautology auditor, query plan EXPLAIN optimizer, breaking schema migration differ, polyglot SQL transpiler (PostgreSQL/MySQL/SQLite), composite B-tree index advisor, relational 3NF/BCNF normalization validat
-- [otipi-mcp](https://freemcp.space/featured/otipi-mcp) — MCP server for Otipi: send and verify SMS, email and OTP codes in Israel from Claude, Cursor and other AI agents. Remote at https://otipi.co.il/mcp or npx otipi-mcp.
-- [notifycx](https://freemcp.space/featured/notifycx) — Official Notify MCP: send transactional email, rehearse sends, verify sending domains (SPF/DKIM), and manage webhooks and logs. `npx -y notifycx-mcp`
-- [k11techlab-selenium-qa-mcp](https://freemcp.space/featured/k11techlab-selenium) — MCP server & Claude Code plugin for Selenium in Python and Java: verified locators, user story to tests, and self-healing locators with an audit trail
 <!-- freemcp:end -->
 
 ---
