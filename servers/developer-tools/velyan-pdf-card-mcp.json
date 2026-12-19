@@ -1,0 +1,17 @@
+{
+  "name": "pdf-card-mcp",
+  "description": "Local-first MCP tool that converts PDFs into polished standalone card-based HTML readers",
+  "git_url": "https://github.com/velyan/pdf-card-mcp",
+  "author_github": "velyan",
+  "category": "developer-tools",
+  "tags": [
+    "accessibility",
+    "claude",
+    "documents",
+    "html",
+    "localfirst"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://my-site-64157e52.ploy.build/"
+}
