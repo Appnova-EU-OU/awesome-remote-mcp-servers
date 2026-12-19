@@ -1,0 +1,17 @@
+{
+  "name": "nodiom-mcp",
+  "description": "Let AI agents edit one section of a Markdown file without rewriting or breaking the rest. MCP server for nodiom, MIT.",
+  "git_url": "https://github.com/Synexiom-Labs/nodiom-mcp",
+  "author_github": "Synexiom-Labs",
+  "category": "ai-agents",
+  "tags": [
+    "aiagent",
+    "ast",
+    "claude",
+    "llm",
+    "markdown"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://www.nodiom.md"
+}
