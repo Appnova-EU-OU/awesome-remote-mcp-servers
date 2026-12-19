@@ -1,0 +1,17 @@
+{
+  "name": "mintpdf",
+  "description": "HTML & Markdown → PDF, as a REST API and an MCP server. No template editor, no dashboard.",
+  "git_url": "https://github.com/TrendTweekers/mintpdf",
+  "author_github": "TrendTweekers",
+  "category": "ai-agents",
+  "tags": [
+    "aiagents",
+    "api",
+    "htmltopdf",
+    "markdowntopdf",
+    "mcp"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://mintpdf.dev"
+}
