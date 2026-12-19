@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [transfa](https://freemcp.space/featured/transfa) — WeTransfer for agents. Dead-simple file sharing CLI for AI agents and developers.
+- [mcp-paperless-ngx](https://freemcp.space/featured/mcp-paperless-ngx) — Model Context Protocol server for Paperless-ngx 3.x — full REST API coverage, schema-aware, token-frugal.
+- [true-memory-fragments](https://freemcp.space/featured/true-memory-fragment) — Catch stale edits across files in multi-agent coding. TMF tracks dependency changes, offers write checks for OpenClaw and Claude Code, and serves code queries over MCP.
+- [obsideo-mcp](https://freemcp.space/featured/obsideo-mcp) — MCP server for Obsideo: encrypted S3-compatible storage with cryptographic possession proofs. 12 GB free, self-serve signup, runs on your machine.
 - [jmap-mcp](https://freemcp.space/featured/jmap-mcp) — A Model Context Protocol (MCP) server that provides tools for interacting with JMAP (JSON Meta Application Protocol) email servers. Built with Deno and using the jmap-jam client library.
 - [mcp-server-duckdb](https://freemcp.space/featured/mcp-server-duckdb) — A Model Context Protocol (MCP) server implementation for DuckDB, providing database interaction capabilities
 - [md-to-pdf-mcp](https://freemcp.space/featured/md-to-pdf-mcp) — Convert Markdown to professional PDFs with customizable themes - MCP server for Claude Desktop
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [open-primeagent](https://freemcp.space/featured/open-primeagent) — What one coding agent learns about your repo, written into AGENTS.md so Claude Code, Codex and opencode all read it. One MCP server. Benchmarks include the ones we lost.
 - [vibe-hardware-mcp](https://freemcp.space/featured/vibe-hardware-mcp) — Autonomous 0-DRC PCB Routing Foundry & Model Context Protocol (MCP) Server for KiCad, Robotics, IoT, ESP32, STM32 & Embedded Hardware (https://calligraphyeda.com)
 - [ServiceNow_Developer_Panel](https://freemcp.space/featured/servicenow-developer) — ServiceNow desktop client and MCP server: query, join and cache Table API data, from the UI or your AI assistant. Read-only.
-- [verse-mcp](https://freemcp.space/featured/verse-mcp) — Verse MCP server: publish and query Verse scenes from AI agents
-- [proxy-toolkit-mcp](https://freemcp.space/featured/proxy-toolkit-mcp) — Reviewed proxy guides, tested configuration templates and bounded diagnostics for MCP clients.
-- [global-executables](https://freemcp.space/featured/global-executables) — A public cross-ecosystem dataset of executable names, continuously collected from package ecosystems and exposed to AI agents via MCP.
-- [k11techlab-performance-qa-mcp](https://freemcp.space/featured/k11techlab-performan) — MCP server & CI tool for load and performance testing as release evidence: API flows as load scenarios, per-endpoint SLOs, statistically significant regressions, k6 or builtin engine, guardrails
 <!-- freemcp:end -->
 
 ---
