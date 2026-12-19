@@ -1,0 +1,16 @@
+{
+  "name": "just-mcp-work",
+  "description": "Save your coding agent's context for code: discover and run tasks across Just, Go, Make, CMake, and Docker through one local MCP server, with compact run results and full logs on demand. Put guardrails around your coding agents' commands.",
+  "git_url": "https://github.com/palchukovsky/just-mcp-work",
+  "author_github": "palchukovsky",
+  "category": "cloud-infra",
+  "tags": [
+    "agent",
+    "agenticai",
+    "automation",
+    "cmake",
+    "developertools"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
