@@ -1,0 +1,17 @@
+{
+  "name": "safe-docx",
+  "description": "Safe DOCX suite: docx-primitives, docx-comparison, safe-docx MCP server",
+  "git_url": "https://github.com/UseJunior/safe-docx",
+  "author_github": "UseJunior",
+  "category": "developer-tools",
+  "tags": [
+    "geminicliextension",
+    "safe",
+    "docx",
+    "suite",
+    "primitives"
+  ],
+  "license": "Apache-2.0",
+  "status": "active",
+  "homepage": "https://safedocx.com"
+}
