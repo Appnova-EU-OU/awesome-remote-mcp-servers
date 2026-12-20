@@ -191,6 +191,7 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [swarmail](https://freemcp.space/featured/swarmail) — Mail between coding-agent sessions, on one machine or across machines: an MCP server and CLI on Bun and SQLite.
 - [paralon-mcp](https://freemcp.space/featured/paralon-mcp) — MCP server for ParalonCloud: rent GPUs by the minute from Claude Code, Cursor or any agent, and as a provider manage your nodes, prices and earnings.
 - [sinogate-mcp](https://freemcp.space/featured/sinogate-mcp) — OpenAI-compatible MCP server for SinoGate Chinese LLM APIs
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 <!-- freemcp:end -->
 
 ---
