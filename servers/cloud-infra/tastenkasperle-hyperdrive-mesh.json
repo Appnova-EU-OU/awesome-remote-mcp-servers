@@ -1,0 +1,17 @@
+{
+  "name": "hyperdrive-mesh",
+  "description": "Serverless, 100% decentralized P2P storage engine & MCP memory mesh   for autonomous AI agents via Hyperswarm DHT and Hypercore v10. Zero   cloud costs, sub-50ms sync & OWASP 2026 security.",
+  "git_url": "https://github.com/tastenkasperle/hyperdrive-mesh",
+  "author_github": "tastenkasperle",
+  "category": "cloud-infra",
+  "tags": [
+    "agenticai",
+    "decentralized",
+    "distributedsystems",
+    "hypercore",
+    "hyperswarm"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://github.com/tastenkasperle/hyperdrive-mesh"
+}
