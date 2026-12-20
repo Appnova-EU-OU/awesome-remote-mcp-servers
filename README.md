@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [safe-docx](https://freemcp.space/featured/safe-docx) — Safe DOCX suite: docx-primitives, docx-comparison, safe-docx MCP server
+- [nodiom-mcp](https://freemcp.space/featured/nodiom-mcp) — Let AI agents edit one section of a Markdown file without rewriting or breaking the rest. MCP server for nodiom, MIT.
+- [pdf-card-mcp](https://freemcp.space/featured/pdf-card-mcp) — Local-first MCP tool that converts PDFs into polished standalone card-based HTML readers
+- [mintpdf](https://freemcp.space/featured/mintpdf) — HTML & Markdown → PDF, as a REST API and an MCP server. No template editor, no dashboard.
 - [transfa](https://freemcp.space/featured/transfa) — WeTransfer for agents. Dead-simple file sharing CLI for AI agents and developers.
 - [mcp-paperless-ngx](https://freemcp.space/featured/mcp-paperless-ngx) — Model Context Protocol server for Paperless-ngx 3.x — full REST API coverage, schema-aware, token-frugal.
 - [true-memory-fragments](https://freemcp.space/featured/true-memory-fragment) — Catch stale edits across files in multi-agent coding. TMF tracks dependency changes, offers write checks for OpenClaw and Claude Code, and serves code queries over MCP.
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [swarmail](https://freemcp.space/featured/swarmail) — Mail between coding-agent sessions, on one machine or across machines: an MCP server and CLI on Bun and SQLite.
 - [paralon-mcp](https://freemcp.space/featured/paralon-mcp) — MCP server for ParalonCloud: rent GPUs by the minute from Claude Code, Cursor or any agent, and as a provider manage your nodes, prices and earnings.
 - [sinogate-mcp](https://freemcp.space/featured/sinogate-mcp) — OpenAI-compatible MCP server for SinoGate Chinese LLM APIs
-- [ooxml-integrity](https://freemcp.space/featured/ooxml-integrity) — Catch what AI agents and scripts silently break in Word .docx edits - lost comments, tracked changes, footnotes - plus .pptx text overflow. Local, deterministic.
-- [open-primeagent](https://freemcp.space/featured/open-primeagent) — What one coding agent learns about your repo, written into AGENTS.md so Claude Code, Codex and opencode all read it. One MCP server. Benchmarks include the ones we lost.
-- [vibe-hardware-mcp](https://freemcp.space/featured/vibe-hardware-mcp) — Autonomous 0-DRC PCB Routing Foundry & Model Context Protocol (MCP) Server for KiCad, Robotics, IoT, ESP32, STM32 & Embedded Hardware (https://calligraphyeda.com)
-- [ServiceNow_Developer_Panel](https://freemcp.space/featured/servicenow-developer) — ServiceNow desktop client and MCP server: query, join and cache Table API data, from the UI or your AI assistant. Read-only.
 <!-- freemcp:end -->
 
 ---
