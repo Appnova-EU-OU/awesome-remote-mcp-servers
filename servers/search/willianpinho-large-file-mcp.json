@@ -1,0 +1,17 @@
+{
+  "name": "large-file-mcp",
+  "description": "MCP server for intelligent handling of large files — smart chunking, search, navigation, and streaming.",
+  "git_url": "https://github.com/willianpinho/large-file-mcp",
+  "author_github": "willianpinho",
+  "category": "search",
+  "tags": [
+    "ai",
+    "claude",
+    "developertools",
+    "llm",
+    "mcp"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://large-file-mcp.dev.willianpinho.com"
+}
