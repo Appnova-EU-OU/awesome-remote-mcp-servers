@@ -1,0 +1,13 @@
+{
+  "name": "mcp-server-opendal",
+  "description": "Model Context Protocol Server for Apache OpenDAL™",
+  "git_url": "https://github.com/Xuanwo/mcp-server-opendal",
+  "author_github": "Xuanwo",
+  "category": "security",
+  "tags": [
+    "opendal",
+    "apache"
+  ],
+  "license": "Apache-2.0",
+  "status": "active"
+}
