@@ -1,0 +1,23 @@
+{
+  "name": "Tripo 3D MCP",
+  "description": "Generate 3D models from text, a single reference image or multiple views, then retrieve results and request conversion to formats such as GLTF or OBJ. The MIT-licensed server calls the metered Ace Data Cloud API.",
+  "git_url": "https://github.com/AceDataCloud/TripoMCP",
+  "homepage": "https://docs.acedata.cloud/en/mcp/tripo",
+  "author_github": "AceDataCloud",
+  "category": "media",
+  "tags": [
+    "3d",
+    "text-to-3d",
+    "image-to-3d",
+    "media"
+  ],
+  "env_keys": [
+    {
+      "key": "ACEDATACLOUD_API_TOKEN",
+      "kind": "required",
+      "description": "Ace Data Cloud API key for the local server to submit or retrieve 3D jobs."
+    }
+  ],
+  "license": "MIT",
+  "status": "active"
+}
