@@ -1,0 +1,17 @@
+{
+  "name": "ftp-deploy-mcp",
+  "description": "MCP server for FTP/FTPS/SFTP deployment, inspection and transfer. Local confinement, host-key pinning, read-only mode and dry runs; optional durable workflow with verified promotion, confirmation and rollback. EN/FR.",
+  "git_url": "https://github.com/alebgl77/ftp-deploy-mcp",
+  "author_github": "alebgl77",
+  "category": "ai-agents",
+  "tags": [
+    "aiagents",
+    "aicoding",
+    "claude",
+    "claudecode",
+    "cursor"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://github.com/alebgl77/ftp-deploy-mcp/releases/latest"
+}
