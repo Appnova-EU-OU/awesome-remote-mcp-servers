@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [mcp-server-opendal](https://freemcp.space/featured/mcp-server-opendal) — Model Context Protocol Server for Apache OpenDAL™
+- [large-file-mcp](https://freemcp.space/featured/large-file-mcp) — MCP server for intelligent handling of large files — smart chunking, search, navigation, and streaming.
+- [distill-mcp](https://freemcp.space/featured/distill-mcp) — Open-source MCP server bridge for Distill — let Claude/Cursor rename your files based on content (AI: Claude/OpenAI/Gemini/Ollama/Apple).
+- [hyperdrive-mesh](https://freemcp.space/featured/hyperdrive-mesh) — Serverless, 100% decentralized P2P storage engine & MCP memory mesh   for autonomous AI agents via Hyperswarm DHT and Hypercore v10. Zero   cloud costs, sub-50ms sync & OWASP 2026 security.
 - [safe-docx](https://freemcp.space/featured/safe-docx) — Safe DOCX suite: docx-primitives, docx-comparison, safe-docx MCP server
 - [nodiom-mcp](https://freemcp.space/featured/nodiom-mcp) — Let AI agents edit one section of a Markdown file without rewriting or breaking the rest. MCP server for nodiom, MIT.
 - [pdf-card-mcp](https://freemcp.space/featured/pdf-card-mcp) — Local-first MCP tool that converts PDFs into polished standalone card-based HTML readers
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [xtell-serial](https://freemcp.space/featured/xtell-serial) — Serial terminal with a GUI that AI assistants (Claude, Cursor…) can drive through MCP
 - [issueops](https://freemcp.space/featured/issueops) — IssueOps agent harness: team memory for coding agents. Cautions and ADRs ship in the same PR as the code. Works with Codex, Claude Code, Omo, omp, and opencode.
 - [web2mcp](https://freemcp.space/featured/web2mcp) — Turn any website or REST API into MCP tools on Cloudflare Workers — config-driven, zero-dependency gateway so any AI agent can call them. 把任意网站/API 变成 AI 可调用的 MCP 工具
-- [db-conn-mcp](https://freemcp.space/featured/db-conn-mcp) — A dead-simple, self-hosted MCP server for safely querying your databases with AI agents (PostgreSQL, native read-only enforcement).
-- [swarmail](https://freemcp.space/featured/swarmail) — Mail between coding-agent sessions, on one machine or across machines: an MCP server and CLI on Bun and SQLite.
-- [paralon-mcp](https://freemcp.space/featured/paralon-mcp) — MCP server for ParalonCloud: rent GPUs by the minute from Claude Code, Cursor or any agent, and as a provider manage your nodes, prices and earnings.
-- [sinogate-mcp](https://freemcp.space/featured/sinogate-mcp) — OpenAI-compatible MCP server for SinoGate Chinese LLM APIs
 <!-- freemcp:end -->
 
 ---
