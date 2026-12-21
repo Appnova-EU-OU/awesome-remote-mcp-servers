@@ -1,0 +1,17 @@
+{
+  "name": "dowse",
+  "description": "Windows-native full-disk search: file names, document contents, and text inside screenshots. Acrylic command palette on Alt+`. Rust · tantivy · Tauri. 本地全盘搜索：文件名、文档内容、截图文字。",
+  "git_url": "https://github.com/ltspace/dowse",
+  "author_github": "ltspace",
+  "category": "search",
+  "tags": [
+    "aiagent",
+    "chinese",
+    "desktopsearch",
+    "everythingalternative",
+    "filesearch"
+  ],
+  "license": "Apache-2.0",
+  "status": "active",
+  "homepage": "https://lter.space/dowse/"
+}
