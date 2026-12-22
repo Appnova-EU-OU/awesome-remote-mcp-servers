@@ -1,0 +1,17 @@
+{
+  "name": "Finance-mcp",
+  "description": "MCP server for market data, SEC filings, macro and risk tooling across Webull, Saxo and IBKR — with order execution behind a human approval step the assistant cannot reach. 38 tools, filtered to what your broker can serve.",
+  "git_url": "https://github.com/Blahaj-gif/Finance-mcp",
+  "author_github": "Blahaj-gif",
+  "category": "ai-agents",
+  "tags": [
+    "anthropic",
+    "claude",
+    "finance",
+    "humanintheloop",
+    "ibkr"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://pypi.org/project/hitl-finance-mcp/"
+}
