@@ -1,0 +1,17 @@
+{
+  "name": "agentsapi-sec-filings",
+  "description": "MCP server exposing SEC EDGAR filings (10-K/10-Q/8-K) as agent tools - pay-per-call in USDC on Base via x402. No API key, no signup.",
+  "git_url": "https://github.com/LakeSky/agentsapi-sec-filings",
+  "author_github": "LakeSky",
+  "category": "ai-agents",
+  "tags": [
+    "aiagents",
+    "base",
+    "mcp",
+    "mcpserver",
+    "payments"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://agentsapi.top/mcp"
+}
