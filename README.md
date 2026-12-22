@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [dowse](https://freemcp.space/featured/dowse) — Windows-native full-disk search: file names, document contents, and text inside screenshots. Acrylic command palette on Alt+`. Rust · tantivy · Tauri. 本地全盘搜索：文件名、文档内容、截图文字。
+- [australian-accounting](https://freemcp.space/featured/australian-accountin) — Australian tax and payroll calculators for accountants. Run the MCP server with Python or use the native Rust build with 83 rate records and 181 worksheet schemas. Use synthetic data only.
+- [ftp-deploy-mcp](https://freemcp.space/featured/ftp-deploy-mcp) — MCP server for FTP/FTPS/SFTP deployment, inspection and transfer. Local confinement, host-key pinning, read-only mode and dry runs; optional durable workflow with verified promotion, confirmation and rollback. EN/FR.
+- [402mcp](https://freemcp.space/featured/402mcp) — MCP server and open registry for HTTP 402 agent payments: decode L402, x402 and MPP challenges and choose a payment rail.
 - [mcp-server-opendal](https://freemcp.space/featured/mcp-server-opendal) — Model Context Protocol Server for Apache OpenDAL™
 - [large-file-mcp](https://freemcp.space/featured/large-file-mcp) — MCP server for intelligent handling of large files — smart chunking, search, navigation, and streaming.
 - [distill-mcp](https://freemcp.space/featured/distill-mcp) — Open-source MCP server bridge for Distill — let Claude/Cursor rename your files based on content (AI: Claude/OpenAI/Gemini/Ollama/Apple).
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [tugport](https://freemcp.space/featured/tugport) — Self-hosted Heroku and Vercel alternative in one Rust binary: deploy Docker apps to your own servers, move off Easypanel or Coolify in one command, and give AI agents scoped keys and MCP.
 - [ctxfw](https://freemcp.space/featured/ctxfw) — High-assurance in-memory Tree-Sitter AST context firewall and pruning MCP server for coding agents (-72.4% token mass).
 - [labview-mcp](https://freemcp.space/featured/labview-mcp) — MCP server that lets AI coding agents (Claude Code, Codex, Cursor) read, create, edit, run and test NI LabVIEW VIs
-- [diogenes-dev-utilities-mcp](https://freemcp.space/featured/diogenes-dev-utiliti) — 14 data extraction, schema healing & workflow orchestration tools: malformed JSON healer, JSON Schema type enforcer, unstructured entity extractor, tabular dataset cleaner, O(n) ReDoS-safe regex synthesizer, XML prompt compiler, Python script synthesizer, RFC summarizer, grounded web brief, context compaction verifier, MCP workflow router
-- [xtell-serial](https://freemcp.space/featured/xtell-serial) — Serial terminal with a GUI that AI assistants (Claude, Cursor…) can drive through MCP
-- [issueops](https://freemcp.space/featured/issueops) — IssueOps agent harness: team memory for coding agents. Cautions and ADRs ship in the same PR as the code. Works with Codex, Claude Code, Omo, omp, and opencode.
-- [web2mcp](https://freemcp.space/featured/web2mcp) — Turn any website or REST API into MCP tools on Cloudflare Workers — config-driven, zero-dependency gateway so any AI agent can call them. 把任意网站/API 变成 AI 可调用的 MCP 工具
 <!-- freemcp:end -->
 
 ---
