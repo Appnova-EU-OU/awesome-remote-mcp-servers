@@ -1,0 +1,17 @@
+{
+  "name": "gtasks-mcp",
+  "description": "Agent-friendly Google Tasks MCP server (stdio & 2025-11-25 Streamable HTTP) and local CLI for task lists, tasks, and subtasks",
+  "git_url": "https://github.com/zcaceres/gtasks-mcp",
+  "author_github": "zcaceres",
+  "category": "ai-agents",
+  "tags": [
+    "cli",
+    "googletasks",
+    "mcp",
+    "mcpserver",
+    "modelcontextprotocol"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://gtasks.zach.dev"
+}
