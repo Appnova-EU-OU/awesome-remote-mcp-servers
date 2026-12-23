@@ -1,0 +1,19 @@
+{
+  "name": "Autotouch-AI/autotouch-mcp",
+  "description": "Hosted Streamable HTTP MCP server for Autotouch AI (https://app.autotouch.ai/api/connected-apps/mcp, OAuth). Research B2B accounts, enrich verified work emails and mobile numbers, build Research Tables, and manage multichannel sales sequences from any MCP client.",
+  "git_url": "https://github.com/Autotouch-AI/autotouch-mcp",
+  "homepage": "https://www.autotouch.ai/docs/api/connect-chatgpt-claude",
+  "author_github": "Autotouch-AI",
+  "category": "productivity",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "sales",
+    "b2b",
+    "crm",
+    "enrichment",
+    "outreach"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
