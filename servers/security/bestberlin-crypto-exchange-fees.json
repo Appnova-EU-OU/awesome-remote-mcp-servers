@@ -1,0 +1,17 @@
+{
+  "name": "crypto-exchange-fees",
+  "description": "NexuAlpha crypto exchange fees and MCP server. Reproducible study of taker fees at 10 derivatives venues on 15 Dec 2026. Historical CSV and JSON through 7 Nov 2026 cover 15 venues, with spot rates for 10 and perpetual rates for 12.",
+  "git_url": "https://github.com/BestBerlin/crypto-exchange-fees",
+  "author_github": "BestBerlin",
+  "category": "security",
+  "tags": [
+    "aiagents",
+    "binance",
+    "bitget",
+    "bybit",
+    "crypto"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://nexualpha.com/rates"
+}
