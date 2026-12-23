@@ -1,0 +1,11 @@
+{
+  "name": "Sofia",
+  "description": "Hosted social media publishing and analytics via Streamable HTTP at https://mcp.sofia-post.com. Sign in with a Sofia account using OAuth.",
+  "git_url": "https://github.com/badjilounes/sofia-mcp",
+  "author_github": "badjilounes",
+  "category": "communication",
+  "tags": ["social-media", "publishing", "analytics", "oauth"],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://docs.sofia-post.com/en/developers/mcp"
+}
