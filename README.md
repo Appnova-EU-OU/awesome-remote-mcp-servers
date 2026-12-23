@@ -91,6 +91,10 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 ## Hosted on freemcp.space
 
 <!-- freemcp:start -->
+- [gtasks-mcp](https://freemcp.space/featured/gtasks-mcp-2) — Agent-friendly Google Tasks MCP server (stdio & 2025-11-25 Streamable HTTP) and local CLI for task lists, tasks, and subtasks
+- [Finance-mcp](https://freemcp.space/featured/finance-mcp) — MCP server for market data, SEC filings, macro and risk tooling across Webull, Saxo and IBKR — with order execution behind a human approval step the assistant cannot reach. 38 tools, filtered to what your broker can serve.
+- [xaudaily-gold-data](https://freemcp.space/featured/xaudaily-gold-data) — Agent-ready daily gold & macro data from xaudaily.com (JSON schema xaudaily.readings/v1): COMEX gold + Shanghai Au99.99, CPI/PCE/NFP, FOMC rate odds, central-bank gold buying, Treasury yields, oil. Ships an Agent Skill and a zero-dependency MCP server. CC BY 4.0 - please cite xaudaily.com.
+- [agentsapi-sec-filings](https://freemcp.space/featured/agentsapi-sec-filing) — MCP server exposing SEC EDGAR filings (10-K/10-Q/8-K) as agent tools - pay-per-call in USDC on Base via x402. No API key, no signup.
 - [dowse](https://freemcp.space/featured/dowse) — Windows-native full-disk search: file names, document contents, and text inside screenshots. Acrylic command palette on Alt+`. Rust · tantivy · Tauri. 本地全盘搜索：文件名、文档内容、截图文字。
 - [australian-accounting](https://freemcp.space/featured/australian-accountin) — Australian tax and payroll calculators for accountants. Run the MCP server with Python or use the native Rust build with 83 rate records and 181 worksheet schemas. Use synthetic data only.
 - [ftp-deploy-mcp](https://freemcp.space/featured/ftp-deploy-mcp) — MCP server for FTP/FTPS/SFTP deployment, inspection and transfer. Local confinement, host-key pinning, read-only mode and dry runs; optional durable workflow with verified promotion, confirmation and rollback. EN/FR.
@@ -187,10 +191,6 @@ Most AI clients support remote MCP via SSE or HTTP. Add the server URL in your c
 - [somtoday-mcp](https://freemcp.space/featured/somtoday-mcp) — Read-only MCP server for the Somtoday parent portal (unofficial)
 - [superzoo-mcp](https://freemcp.space/featured/superzoo-mcp) — Read-only pet supply search, price lookup, and store availability across Super zoo storefronts in Slovakia, Czechia, and Poland.
 - [figlens](https://freemcp.space/featured/figlens) — 🔍 Offline Figma MCP server and CLI for coding agents (Claude Code, Codex, Cursor, OpenCode). Reads saved .fig files: layout, SVG assets, reference renders, screenshot comparison and revision diffs. No Figma login, Dev Mode seat or API rate limits.
-- [frugal-blender-mcp](https://freemcp.space/featured/frugal-blender-mcp) — Let your AI agent build Blender scenes with 4 MCP tools instead of 31. 338 tokens of fixed context, batched edits, permission-gated Python. Works with Claude Code, Codex, Cursor and Claude Desktop.
-- [tugport](https://freemcp.space/featured/tugport) — Self-hosted Heroku and Vercel alternative in one Rust binary: deploy Docker apps to your own servers, move off Easypanel or Coolify in one command, and give AI agents scoped keys and MCP.
-- [ctxfw](https://freemcp.space/featured/ctxfw) — High-assurance in-memory Tree-Sitter AST context firewall and pruning MCP server for coding agents (-72.4% token mass).
-- [labview-mcp](https://freemcp.space/featured/labview-mcp) — MCP server that lets AI coding agents (Claude Code, Codex, Cursor) read, create, edit, run and test NI LabVIEW VIs
 <!-- freemcp:end -->
 
 ---
