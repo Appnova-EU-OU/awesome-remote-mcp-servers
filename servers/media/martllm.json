@@ -1,0 +1,19 @@
+{
+  "name": "MartLLM",
+  "description": "Hosted MCP server over a paid market of image, video, music and speech models. Tools quote each call at a hard maximum before it runs, then generate, poll and fetch the result. Prepaid, no free tier; authenticates with a Bearer key.",
+  "git_url": "https://github.com/AL-Global-Org/martllm",
+  "npm_package": "martllm",
+  "homepage": "https://martllm.com/docs/mcp",
+  "author_github": "AL-Global-Org",
+  "category": "media",
+  "tags": ["media", "image-generation", "video-generation", "music", "text-to-speech", "remote"],
+  "env_keys": [
+    {
+      "key": "MARTLLM_API_KEY",
+      "kind": "client",
+      "description": "MartLLM API key, sent as Authorization: Bearer. The server is hosted, so the key goes in the client config, not the container."
+    }
+  ],
+  "license": "MIT",
+  "status": "active"
+}
