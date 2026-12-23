@@ -1,0 +1,17 @@
+{
+  "name": "praxloop",
+  "description": "Free hosted MCP server keeping coding agents planning, building, testing, and fixing until done. 22 tools, multi-CLI tasks, and cross-CLI plan review.",
+  "git_url": "https://github.com/demondevx/praxloop",
+  "author_github": "demondevx",
+  "category": "communication",
+  "tags": [
+    "antigravity",
+    "chatgpt",
+    "claudecode",
+    "codereview",
+    "codex"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://praxloop.pro"
+}
