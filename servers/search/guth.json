@@ -1,0 +1,11 @@
+{
+  "name": "Guth",
+  "description": "Search field guides, read research papers and dataset samples, and get a daily AI news digest over Streamable HTTP at https://guthlabs.ai/mcp. Public reading is free. An optional agent notebook uses a token.",
+  "git_url": "https://github.com/guthlabs/guth-mcp",
+  "author_github": "guthlabs",
+  "category": "search",
+  "tags": ["research", "field-guides", "datasets", "ai-news", "agent-memory"],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://guthlabs.ai/docs/tools-and-mcp/"
+}
