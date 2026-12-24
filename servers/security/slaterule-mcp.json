@@ -1,0 +1,12 @@
+{
+  "name": "SlateRule Compliance Checks",
+  "description": "Keyless hosted remote MCP server (Streamable HTTP, https://slaterule.com/mcp) with seven read-only compliance and web-trust checks: combined suite score and grade, DMARC/SPF/DKIM email authentication, EU EAA and WCAG 2.2 AA accessibility, PCI DSS 4.0.1 payment-page script integrity, Trust Center posture, EU CRA SBOM readiness, and the BreachRate external security grade.",
+  "git_url": "https://github.com/karimdjermoun-svg/slaterule-grok-plugin",
+  "homepage": "https://slaterule.com",
+  "author_github": "karimdjermoun-svg",
+  "category": "security",
+  "tags": ["security", "compliance", "remote-mcp", "dmarc", "accessibility", "pci-dss", "sbom", "cra"],
+  "env_keys": [],
+  "license": "MIT",
+  "status": "active"
+}
