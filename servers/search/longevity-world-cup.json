@@ -1,0 +1,17 @@
+{
+  "name": "Longevity World Cup",
+  "description": "Look up public longevity competition standings, compare athletes and flag teams, and preview a rank. Connect over Streamable HTTP at https://longevityworldcup.com/mcp without an account or API key.",
+  "git_url": "https://github.com/nopara73/LongevityWorldCup",
+  "homepage": "https://longevityworldcup.com/plugin/support",
+  "author_github": "nopara73",
+  "category": "search",
+  "tags": [
+    "sports",
+    "longevity",
+    "standings",
+    "athletes",
+    "read-only"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
