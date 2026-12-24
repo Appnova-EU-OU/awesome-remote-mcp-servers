@@ -1,0 +1,17 @@
+{
+  "name": "trading-research-agents",
+  "description": "Autonomous trading agents with deterministic execution. The agents propose, the system decides.",
+  "git_url": "https://github.com/BijectiveLabs/trading-research-agents",
+  "author_github": "BijectiveLabs",
+  "category": "search",
+  "tags": [
+    "aiagents",
+    "algorithmictrading",
+    "anthropic",
+    "autonomousagents",
+    "ccxt"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://bijectivelabs.dev/bitra"
+}
