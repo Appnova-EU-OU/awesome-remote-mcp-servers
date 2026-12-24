@@ -1,0 +1,17 @@
+{
+  "name": "x402-agent-hub-mcp",
+  "description": "MCP server for x402 Agent Hub: CFD/Forex ECN microstructure & ICT killzones, prop-firm risk sizing, LLM web markdown extraction, WhatsApp lead enrichment, SEO audits & SVG/PNG visual cards via x402 Base USDC",
+  "git_url": "https://github.com/BlackCat-cyber-creator/x402-agent-hub-mcp",
+  "author_github": "BlackCat-cyber-creator",
+  "category": "ai-agents",
+  "tags": [
+    "base",
+    "cfd",
+    "forex",
+    "leadenrichment",
+    "mcp"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://tryponcho.com/m/x402-agent-hub.x402-agent-hub.workers.dev"
+}
