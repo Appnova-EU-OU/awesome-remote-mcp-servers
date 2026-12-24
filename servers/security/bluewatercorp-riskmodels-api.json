@@ -1,0 +1,17 @@
+{
+  "name": "RiskModels_API",
+  "description": "US equity and portfolio risk decomposition (market, sector, subsector and stock-specific), ETF hedge ratios and point-in-time fundamentals from the RiskModels factor model. Hosted MCP with OAuth, or the npm stdio package @riskmodels/mcp.",
+  "git_url": "https://github.com/BlueWaterCorp/RiskModels_API",
+  "author_github": "BlueWaterCorp",
+  "category": "security",
+  "tags": [
+    "riskmodels",
+    "api",
+    "equity",
+    "portfolio",
+    "risk"
+  ],
+  "license": "Apache-2.0",
+  "status": "active",
+  "homepage": "https://riskmodels-api.vercel.app"
+}
