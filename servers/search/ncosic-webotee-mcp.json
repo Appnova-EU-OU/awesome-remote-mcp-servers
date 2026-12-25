@@ -1,0 +1,17 @@
+{
+  "name": "webotee-mcp",
+  "description": "Amazon Product Research MCP connector for Claude & ChatGPT — Webotee AI Connect",
+  "git_url": "https://github.com/ncosic/webotee-mcp",
+  "author_github": "ncosic",
+  "category": "search",
+  "tags": [
+    "amazon",
+    "amazonseller",
+    "chatgpt",
+    "claude",
+    "mcp"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://www.webotee.com/amazon-product-research-mcp"
+}
