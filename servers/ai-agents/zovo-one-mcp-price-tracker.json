@@ -1,0 +1,17 @@
+{
+  "name": "mcp-price-tracker",
+  "description": "Model Context Protocol (MCP) server for price tracking, a price tracker and price drop watcher for shop pages. Check and watch product prices on ordinary shop pages. Works with Claude Desktop, Claude Code and Cursor.",
+  "git_url": "https://github.com/zovo-one/mcp-price-tracker",
+  "author_github": "zovo-one",
+  "category": "ai-agents",
+  "tags": [
+    "ai",
+    "claude",
+    "claudecode",
+    "claudedesktop",
+    "cursor"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://mcp.zovo.one/s/price-tracker"
+}
