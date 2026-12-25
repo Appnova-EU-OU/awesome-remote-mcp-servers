@@ -1,0 +1,17 @@
+{
+  "name": "tugport",
+  "description": "Self-hosted Heroku and Vercel alternative in one Rust binary: deploy Docker apps to your own servers, move off Easypanel or Coolify in one command, and give AI agents scoped keys and MCP.",
+  "git_url": "https://github.com/backmeupplz/tugport",
+  "author_github": "backmeupplz",
+  "category": "cloud-infra",
+  "tags": [
+    "coolifyalternative",
+    "deployment",
+    "docker",
+    "dockercompose",
+    "dokployalternative"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://tugport.com"
+}
