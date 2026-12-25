@@ -1,0 +1,17 @@
+{
+  "name": "frugal-blender-mcp",
+  "description": "Let your AI agent build Blender scenes with 4 MCP tools instead of 31. 338 tokens of fixed context, batched edits, permission-gated Python. Works with Claude Code, Codex, Cursor and Claude Desktop.",
+  "git_url": "https://github.com/mohakmalviya/frugal-blender-mcp",
+  "author_github": "mohakmalviya",
+  "category": "ai-agents",
+  "tags": [
+    "3d",
+    "aiagents",
+    "blender",
+    "blenderaddon",
+    "bpy"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://pypi.org/project/frugal-blender-mcp/"
+}
