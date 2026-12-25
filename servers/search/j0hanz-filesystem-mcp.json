@@ -1,0 +1,17 @@
+{
+  "name": "filesystem-mcp",
+  "description": "Filesystem MCP server for AI assistants. Search, read, edit, and manage local files in directories you choose.",
+  "git_url": "https://github.com/j0hanz/filesystem-mcp",
+  "author_github": "j0hanz",
+  "category": "search",
+  "tags": [
+    "aiagents",
+    "claude",
+    "cursor",
+    "developertools",
+    "diff"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://github.com/j0hanz/filesystem-mcp#readme"
+}
