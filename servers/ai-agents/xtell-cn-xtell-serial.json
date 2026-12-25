@@ -1,0 +1,17 @@
+{
+  "name": "xtell-serial",
+  "description": "Serial terminal with a GUI that AI assistants (Claude, Cursor…) can drive through MCP",
+  "git_url": "https://github.com/xtell-cn/xtell-serial",
+  "author_github": "xtell-cn",
+  "category": "ai-agents",
+  "tags": [
+    "xtell",
+    "serial",
+    "terminal",
+    "gui",
+    "assistants"
+  ],
+  "license": "Apache-2.0",
+  "status": "active",
+  "homepage": "https://www.xtell.cn"
+}
