@@ -1,0 +1,17 @@
+{
+  "name": "bridge",
+  "description": "ComplyEaze Bridge is an open-source (Apache-2.0) TallyPrime MCP server for Claude Desktop, for CA firms and accountants. Reads the books on your own computer; prepares vouchers from bank statements as an import file. Posting is off by default; when on, you approve each voucher.",
+  "git_url": "https://github.com/ComplyEaze/bridge",
+  "author_github": "ComplyEaze",
+  "category": "security",
+  "tags": [
+    "accounting",
+    "bankstatement",
+    "charteredaccountant",
+    "claude",
+    "claudedesktop"
+  ],
+  "license": "Apache-2.0",
+  "status": "active",
+  "homepage": "https://bridge.complyeaze.com"
+}
