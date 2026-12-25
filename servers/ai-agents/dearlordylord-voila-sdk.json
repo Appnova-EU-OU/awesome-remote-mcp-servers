@@ -1,0 +1,16 @@
+{
+  "name": "voila-sdk",
+  "description": "Voila.ca shopping sdk and mcp to make shopping accessible to coding agents",
+  "git_url": "https://github.com/dearlordylord/voila-sdk",
+  "author_github": "dearlordylord",
+  "category": "ai-agents",
+  "tags": [
+    "voila",
+    "sdk",
+    "shopping",
+    "make",
+    "accessible"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
