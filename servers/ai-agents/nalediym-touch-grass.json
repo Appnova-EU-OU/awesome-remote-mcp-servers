@@ -1,0 +1,17 @@
+{
+  "name": "touch-grass",
+  "description": "A Claude Code plugin that teaches your AI agent to remind you to go outside. Weather-aware, sunset-aware, session-aware. Ships an MCP server + SessionStart hook + skill.",
+  "git_url": "https://github.com/nalediym/touch-grass",
+  "author_github": "nalediym",
+  "category": "ai-agents",
+  "tags": [
+    "aiagent",
+    "breakreminder",
+    "claudecode",
+    "claudecodehooks",
+    "claudecodeplugin"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://touch-grass-xi.vercel.app"
+}
