@@ -1,0 +1,17 @@
+{
+  "name": "changethisfile-mcp",
+  "description": "MCP server for ChangeThisFile — file conversion across 1,000+ routes (image, video, audio, document, data, font, ebook, archive), plus translation, table extraction and exact-size compression. 25 free conversions/month without a key; free API key for more.",
+  "git_url": "https://github.com/aadilr/changethisfile-mcp",
+  "author_github": "aadilr",
+  "category": "media",
+  "tags": [
+    "converter",
+    "fileconversion",
+    "mcp",
+    "mcpserver",
+    "modelcontextprotocol"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://changethisfile.com"
+}
