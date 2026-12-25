@@ -1,0 +1,17 @@
+{
+  "name": "gurupdf-mcp",
+  "description": "Free MCP server to convert, compress & merge PDFs and 100+ file formats (Word, Excel, images, ebooks) from Claude, Cursor, VS Code & any AI agent. Powered by GuruPDF.",
+  "git_url": "https://github.com/GuruPDF/gurupdf-mcp",
+  "author_github": "GuruPDF",
+  "category": "media",
+  "tags": [
+    "aiagent",
+    "aitools",
+    "claude",
+    "compresspdf",
+    "cursor"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://gurupdf.com"
+}
