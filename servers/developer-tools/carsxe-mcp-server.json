@@ -1,0 +1,52 @@
+{
+  "name": "CarsXE MCP Server",
+  "description": "Official hosted MCP server for CarsXE vehicle data: VIN decoding, license plate lookup, vehicle specs, market value, vehicle history, recalls, OBD-II code decoding, vehicle images, and VIN/plate recognition from photos.",
+  "git_url": "https://github.com/carsxe/carsxe-mcp-server",
+  "homepage": "https://api.carsxe.com/?source=freemcp_space",
+  "author_github": "carsxe",
+  "category": "developer-tools",
+  "tags": [
+    "carsxe",
+    "vehicle-data",
+    "vin",
+    "license-plate",
+    "automotive",
+    "remote",
+    "official"
+  ],
+  "env_keys": [
+    {
+      "key": "CARSXE_API_KEY",
+      "kind": "client",
+      "description": "CarsXE API key, sent as X-API-Key, Bearer, or ?key=. Optional for clients that support OAuth 2.1 sign-in."
+    }
+  ],
+  "license": "MIT",
+  "status": "active"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
