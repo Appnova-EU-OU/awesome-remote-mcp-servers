@@ -1,0 +1,17 @@
+{
+  "name": "cartai-mcp-server",
+  "description": "Agentic checkout for platforms. Search products, get live pricing and place orders on merchant sites worldwide from one MCP server.",
+  "git_url": "https://github.com/TheCartAI/cartai-mcp-server",
+  "author_github": "TheCartAI",
+  "category": "search",
+  "tags": [
+    "agenticcheckout",
+    "agenticcommerce",
+    "aiagents",
+    "checkoutapi",
+    "mcp"
+  ],
+  "license": "Apache-2.0",
+  "status": "active",
+  "homepage": "https://www.cartai.ai/"
+}
