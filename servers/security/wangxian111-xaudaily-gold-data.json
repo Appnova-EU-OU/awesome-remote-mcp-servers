@@ -1,0 +1,17 @@
+{
+  "name": "xaudaily-gold-data",
+  "description": "Agent-ready daily gold & macro data from xaudaily.com (JSON schema xaudaily.readings/v1): COMEX gold + Shanghai Au99.99, CPI/PCE/NFP, FOMC rate odds, central-bank gold buying, Treasury yields, oil. Ships an Agent Skill and a zero-dependency MCP server. CC BY 4.0 - please cite xaudaily.com.",
+  "git_url": "https://github.com/Wangxian111/xaudaily-gold-data",
+  "author_github": "Wangxian111",
+  "category": "security",
+  "tags": [
+    "agentskill",
+    "centralbankgold",
+    "claudeskills",
+    "commodities",
+    "dataset"
+  ],
+  "license": "CC-BY-4.0",
+  "status": "active",
+  "homepage": "https://xaudaily.com/data/"
+}
