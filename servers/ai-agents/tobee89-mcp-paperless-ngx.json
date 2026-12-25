@@ -1,0 +1,16 @@
+{
+  "name": "mcp-paperless-ngx",
+  "description": "Model Context Protocol server for Paperless-ngx 3.x — full REST API coverage, schema-aware, token-frugal.",
+  "git_url": "https://github.com/tobee89/mcp-paperless-ngx",
+  "author_github": "tobee89",
+  "category": "ai-agents",
+  "tags": [
+    "claude",
+    "dms",
+    "mcp",
+    "modelcontextprotocol",
+    "paperless"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
