@@ -1,0 +1,17 @@
+{
+  "name": "agentic-swmm-workflow",
+  "description": "Agentic SWMM is an automated, auditable, and memory-informed framework for reproducible stormwater modelling, integrating QGIS and EPA SWMM through the aiswmm runtime, reusable Skills, and MCP interfaces, with QA verification, provenance tracking, calibration support, and Codex, Hermes, Claude code as well as OpenClaw compatibility",
+  "git_url": "https://github.com/Zhonghao1995/agentic-swmm-workflow",
+  "author_github": "Zhonghao1995",
+  "category": "search",
+  "tags": [
+    "agenticai",
+    "agenticframework",
+    "claudecode",
+    "claudeskills",
+    "codex"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://aiswmm.com"
+}
