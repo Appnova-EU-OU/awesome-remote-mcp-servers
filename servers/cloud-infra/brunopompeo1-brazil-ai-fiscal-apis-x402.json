@@ -1,0 +1,16 @@
+{
+  "name": "brazil-ai-fiscal-apis-x402",
+  "description": "APIs de NF-e XML, Boletos FEBRABAN, Simples Nacional/Fator R, CNPJ/PIX e Banco Central para IAs, ERPs e n8n (x402 + MCP)",
+  "git_url": "https://github.com/brunopompeo1/brazil-ai-fiscal-apis-x402",
+  "author_github": "brunopompeo1",
+  "category": "cloud-infra",
+  "tags": [
+    "aiagents",
+    "boleto",
+    "cloudflareworkers",
+    "cnpj",
+    "contabilidade"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
