@@ -1,0 +1,17 @@
+{
+  "name": "distill-mcp",
+  "description": "Open-source MCP server bridge for Distill — let Claude/Cursor rename your files based on content (AI: Claude/OpenAI/Gemini/Ollama/Apple).",
+  "git_url": "https://github.com/juergenkoller-software/distill-mcp",
+  "author_github": "juergenkoller-software",
+  "category": "security",
+  "tags": [
+    "ai",
+    "automation",
+    "claude",
+    "claudecode",
+    "claudedesktop"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://store.juergenkoller.software/en/apps/distill"
+}
