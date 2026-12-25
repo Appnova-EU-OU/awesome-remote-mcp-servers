@@ -1,0 +1,17 @@
+{
+  "name": "mcp-broker",
+  "description": "One host and one port for many MCP servers: browsers, devices, simulators and stdio tools.",
+  "git_url": "https://github.com/pandaGaume/mcp-broker",
+  "author_github": "pandaGaume",
+  "category": "ai-agents",
+  "tags": [
+    "agenticai",
+    "aitools",
+    "anthropic",
+    "anthropicclaude",
+    "behavior"
+  ],
+  "license": "Apache-2.0",
+  "status": "active",
+  "homepage": "https://pandagaume.github.io/mcp-broker/"
+}
