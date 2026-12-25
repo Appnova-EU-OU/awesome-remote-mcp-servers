@@ -1,0 +1,11 @@
+{
+  "name": "Sprites Ads MCP Servers",
+  "description": "Hosted MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, from Sprites, an AI marketing agent. Changes are proposed as approval cards.",
+  "git_url": "https://github.com/sprites-ai/ads-mcp-servers",
+  "author_github": "sprites-ai",
+  "category": "ai-agents",
+  "tags": ["ads", "marketing", "google-ads", "meta-ads", "seo", "remote"],
+  "homepage": "https://www.sprites.ai/mcp",
+  "license": "MIT",
+  "status": "active"
+}
