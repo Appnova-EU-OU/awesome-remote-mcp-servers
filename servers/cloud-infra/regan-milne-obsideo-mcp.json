@@ -1,0 +1,17 @@
+{
+  "name": "obsideo-mcp",
+  "description": "MCP server for Obsideo: encrypted S3-compatible storage with cryptographic possession proofs. 12 GB free, self-serve signup, runs on your machine.",
+  "git_url": "https://github.com/Regan-Milne/obsideo-mcp",
+  "author_github": "Regan-Milne",
+  "category": "cloud-infra",
+  "tags": [
+    "aiagents",
+    "claude",
+    "encryptedstorage",
+    "mcp",
+    "mcpserver"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://obsideo.io"
+}
