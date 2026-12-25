@@ -1,0 +1,26 @@
+{
+  "name": "Leadsets",
+  "description": "Hosted remote MCP server that gives AI agents B2B contact data: search people and companies, enrich people and companies with verified work email, verify emails, and read company websites and job postings. Needs a Leadsets API key (OAuth sign-in in clients that support it). Free plan available; paid plans from $29/month.",
+  "git_url": "https://github.com/leadsets/leadsets-mcp",
+  "homepage": "https://www.leadsets.ai/mcp",
+  "author_github": "leadsets",
+  "category": "search",
+  "tags": [
+    "b2b-data",
+    "lead-generation",
+    "enrichment",
+    "email-verification",
+    "people-search",
+    "remote",
+    "hosted"
+  ],
+  "env_keys": [
+    {
+      "key": "LEADSETS_API_KEY",
+      "kind": "client",
+      "description": "Leadsets API key, sent as Authorization: Bearer <key>. Get one at https://www.leadsets.ai/signup"
+    }
+  ],
+  "license": "MIT",
+  "status": "active"
+}
