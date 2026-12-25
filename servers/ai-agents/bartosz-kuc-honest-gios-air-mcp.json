@@ -1,0 +1,16 @@
+{
+  "name": "honest-gios-air-mcp",
+  "description": "Local MCP server for GIOŚ Polish air-quality API",
+  "git_url": "https://github.com/bartosz-kuc/honest-gios-air-mcp",
+  "author_github": "bartosz-kuc",
+  "category": "ai-agents",
+  "tags": [
+    "airquality",
+    "gios",
+    "honestmcp",
+    "mcp",
+    "mcpserver"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
