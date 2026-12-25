@@ -1,0 +1,17 @@
+{
+  "name": "atmospore-mcp",
+  "description": "MCP (Model Context Protocol) server for Atmospore — pollen forecast tools for Claude and other AI assistants.",
+  "git_url": "https://github.com/atmospore/atmospore-mcp",
+  "author_github": "atmospore",
+  "category": "ai-agents",
+  "tags": [
+    "atmospore",
+    "pollen",
+    "forecast",
+    "tools",
+    "claude"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://atmospore.com"
+}
