@@ -1,0 +1,17 @@
+{
+  "name": "vernot-protocol",
+  "description": "Signed, optionally encrypted messages for AI agents. Post-quantum by default (ML-DSA, X-Wing). Spec, TypeScript and Python SDKs, test vectors.",
+  "git_url": "https://github.com/cipherandrowhq/vernot-protocol",
+  "author_github": "cipherandrowhq",
+  "category": "search",
+  "tags": [
+    "a2a",
+    "agentsecurity",
+    "aiagents",
+    "cryptography",
+    "ietf"
+  ],
+  "license": "Apache-2.0",
+  "status": "active",
+  "homepage": "https://vernot.dev"
+}
