@@ -1,0 +1,16 @@
+{
+  "name": "eco-router-mcp",
+  "description": "MCP server that helps AI agents pick the lowest-carbon cloud region for a workload.",
+  "git_url": "https://github.com/stevensu04/eco-router-mcp",
+  "author_github": "stevensu04",
+  "category": "cloud-infra",
+  "tags": [
+    "aws",
+    "azure",
+    "carbonaware",
+    "cloudregions",
+    "gcp"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
