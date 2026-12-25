@@ -1,0 +1,16 @@
+{
+  "name": "Chisel",
+  "description": "🪛 Rust powered precision file tools for AI agents thats minimize context use: patch-based edits, kernel-enforced path confinement.  Dramatically fewer tokens than naive read/write.  MCP Server or embeddable, bring your own MCP (Rust, Python, Nodejs).  Come with Skills.md (npx skills add ckanthony/Chisel)",
+  "git_url": "https://github.com/ckanthony/Chisel",
+  "author_github": "ckanthony",
+  "category": "ai-agents",
+  "tags": [
+    "chisel",
+    "rust",
+    "powered",
+    "precision",
+    "file"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
