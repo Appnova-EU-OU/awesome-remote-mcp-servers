@@ -1,0 +1,17 @@
+{
+  "name": "chestny-znak-mcp-ru",
+  "description": "MCP-сервер для Честного знака (ГИС МТ и СУЗ): 33 метода, коды маркировки, заказы на эмиссию, отчёты | MCP server for Chestny ZNAK, the Russian product labelling system (GIS MT and SUZ): 33 methods.",
+  "git_url": "https://github.com/ilyautov/chestny-znak-mcp-ru",
+  "author_github": "ilyautov",
+  "category": "ai-agents",
+  "tags": [
+    "agentskills",
+    "aiagents",
+    "chestnyznak",
+    "claude",
+    "claudecode"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://business-mcp-ru.aifrontier.tech/chestny-znak-api.html"
+}
