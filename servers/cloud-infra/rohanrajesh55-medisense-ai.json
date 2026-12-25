@@ -1,0 +1,17 @@
+{
+  "name": "MediSense-AI",
+  "description": "Evidence-grounded medication safety, clinical trial discovery & deterministic red-flag triage backed by OpenFDA, RxNorm, ClinicalTrials.gov & PubMed (Web, MCP & SKILL.md).",
+  "git_url": "https://github.com/RohanRajesh55/MediSense-AI",
+  "author_github": "RohanRajesh55",
+  "category": "cloud-infra",
+  "tags": [
+    "agentskills",
+    "aiagents",
+    "clinicalai",
+    "clinicaltrials",
+    "cloudflarepages"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://medisense-ai.pages.dev"
+}
