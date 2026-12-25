@@ -1,0 +1,17 @@
+{
+  "name": "convertica-mcp",
+  "description": "MCP server for convertica.net: convert PDF, Word, Excel, PowerPoint, EPUB, HEIC and images from Claude, Cursor or any MCP client",
+  "git_url": "https://github.com/convertica-net/convertica-mcp",
+  "author_github": "convertica-net",
+  "category": "media",
+  "tags": [
+    "aitools",
+    "claude",
+    "convertica",
+    "cursor",
+    "docx"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://convertica.net/api/"
+}
