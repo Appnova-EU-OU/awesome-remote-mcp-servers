@@ -1,0 +1,11 @@
+{
+  "name": "Clayton Cybersecurity MCP",
+  "description": "Free, zero-auth Streamable HTTP remote MCP server for cybersecurity, DevSecOps, SecOps, passive DNS/OSINT, and compliance auditing (also exposing focused /mcp/devsecops, /mcp/secops, /mcp/osint, and /mcp/privacy scopes).",
+  "git_url": "https://github.com/claytoncybersecurity/claytoncyber-mcp",
+  "homepage": "https://claytoncyber.com/agents.md",
+  "author_github": "claytoncybersecurity",
+  "category": "security",
+  "tags": ["security", "devsecops", "secops", "osint", "compliance", "remote"],
+  "license": "MIT",
+  "status": "active"
+}
