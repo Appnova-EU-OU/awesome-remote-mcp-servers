@@ -1,0 +1,17 @@
+{
+  "name": "weather-intel-mcp",
+  "description": "Keyless MCP server giving AI agents US weather, NWS alerts, USGS earthquakes, elevation and address geocoding. No API keys.",
+  "git_url": "https://github.com/datakoot/weather-intel-mcp",
+  "author_github": "datakoot",
+  "category": "ai-agents",
+  "tags": [
+    "aiagents",
+    "aitools",
+    "claude",
+    "forecast",
+    "geocoding"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://weather.datakoot.com"
+}
