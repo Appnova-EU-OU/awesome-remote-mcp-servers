@@ -1,0 +1,23 @@
+{
+  "name": "TruckerFetch",
+  "description": "Research U.S. motor carriers, published operating authority, and observed insurance filings with source dates. The MIT-licensed local stdio server requires Node.js 24+ and a scoped TruckerFetch Pro API key.",
+  "git_url": "https://github.com/truckerfetch/truckerfetch-mcp",
+  "homepage": "https://truckerfetch.com/mcp",
+  "author_github": "truckerfetch",
+  "category": "data-processing",
+  "tags": [
+    "logistics",
+    "fmcsa",
+    "carrier-research",
+    "insurance"
+  ],
+  "env_keys": [
+    {
+      "key": "TRUCKERFETCH_API_KEY",
+      "kind": "required",
+      "description": "Scoped TruckerFetch Pro REST API access for the Node.js stdio bridge. Use data:read for authority research."
+    }
+  ],
+  "license": "MIT",
+  "status": "active"
+}
