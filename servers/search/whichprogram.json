@@ -1,0 +1,16 @@
+{
+  "name": "whichprogram",
+  "description": "Search affiliate programs by country or network and compare commissions, cookie windows and payout conditions. Use Streamable HTTP at https://www.whichprogram.com/mcp without an API key.",
+  "git_url": "https://github.com/blogmojo/whichprogram-connectors",
+  "author_github": "blogmojo",
+  "homepage": "https://www.whichprogram.com/mcp/help",
+  "category": "search",
+  "tags": [
+    "affiliate-programs",
+    "marketing",
+    "research",
+    "commissions"
+  ],
+  "license": "Proprietary hosted service",
+  "status": "active"
+}
