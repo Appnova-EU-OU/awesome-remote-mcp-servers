@@ -1,0 +1,15 @@
+{
+  "name": "SeoByAgents",
+  "description": "Hosted MCP at https://seobyagents.com/mcp for keyword, SERP, backlink and AI-visibility research. OAuth or API key and paid credits required. Includes backlink-purchase actions. Public repository contains the MIT client and skills; the hosted server is proprietary.",
+  "git_url": "https://github.com/SeoByAgents/seobyagents",
+  "author_github": "SeoByAgents",
+  "category": "search",
+  "tags": [
+    "seo",
+    "keywords",
+    "analytics"
+  ],
+  "license": "Proprietary hosted service; MIT client",
+  "status": "active",
+  "homepage": "https://seobyagents.com/docs"
+}
