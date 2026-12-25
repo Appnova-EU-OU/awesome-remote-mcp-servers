@@ -1,0 +1,17 @@
+{
+  "name": "bestprice-mcp",
+  "description": "Official BestPrice MCP and WebMCP for shopping decisions, product search, offer comparison, and price history",
+  "git_url": "https://github.com/TheBestCo/bestprice-mcp",
+  "author_github": "TheBestCo",
+  "category": "search",
+  "tags": [
+    "agentplugins",
+    "aishopping",
+    "chatgpt",
+    "claude",
+    "conversationalcommerce"
+  ],
+  "license": "Apache-2.0",
+  "status": "active",
+  "homepage": "https://www.bestprice.gr/mcp"
+}
