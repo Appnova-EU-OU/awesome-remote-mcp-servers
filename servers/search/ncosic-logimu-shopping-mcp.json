@@ -1,0 +1,17 @@
+{
+  "name": "logimu-shopping-mcp",
+  "description": "Amazon (11 marketplaces) and Walmart US product data for Claude, ChatGPT and any MCP client: ranked product search, prices, buy box, sellers, rank and price history. 5 free shopping searches a day without signup; plans from $19/month. Hosted MCP: https://api.logimu.com/mcp",
+  "git_url": "https://github.com/ncosic/logimu-shopping-mcp",
+  "author_github": "ncosic",
+  "category": "search",
+  "tags": [
+    "amazon",
+    "amazonapidata",
+    "amazonbestsellers",
+    "amazonpricehistory",
+    "amazonproductapi"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://www.logimu.com/shopping-mcp/"
+}
