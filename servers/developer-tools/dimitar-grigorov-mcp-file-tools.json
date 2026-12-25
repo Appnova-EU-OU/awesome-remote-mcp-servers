@@ -1,0 +1,16 @@
+{
+  "name": "mcp-file-tools",
+  "description": "MCP server for file operations on non-UTF-8 text: detects the encoding from the bytes, hands the model UTF-8, and writes back in the original encoding with BOM and CRLF/LF intact. 24 encodings — Cyrillic/CP1251, CP1252, KOI8, ISO-8859, UTF-16, GBK/GB18030.",
+  "git_url": "https://github.com/dimitar-grigorov/mcp-file-tools",
+  "author_github": "dimitar-grigorov",
+  "category": "developer-tools",
+  "tags": [
+    "bom",
+    "claude",
+    "cp1251",
+    "cp1252",
+    "cyrillic"
+  ],
+  "license": "GPL-3.0",
+  "status": "active"
+}
