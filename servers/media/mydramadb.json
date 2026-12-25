@@ -1,0 +1,11 @@
+{
+  "name": "MyDramaDB",
+  "description": "Search Korean dramas by title, check cast and character credits, and look up individual episodes with spoiler controls. Hosted Streamable HTTP endpoint at https://mydramadb.com/mcp. Read-only, rate limited, no account or API key.",
+  "git_url": "https://github.com/MyDramaDB/mydramadb-mcp",
+  "homepage": "https://mydramadb.com/connect",
+  "author_github": "MyDramaDB",
+  "category": "media",
+  "tags": ["kdrama", "television", "cast", "episodes"],
+  "license": "Proprietary (MyDramaDB Terms of Service)",
+  "status": "active"
+}
