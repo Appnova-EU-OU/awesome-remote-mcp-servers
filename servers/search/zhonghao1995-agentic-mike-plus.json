@@ -1,0 +1,17 @@
+{
+  "name": "Agentic-MIKE-Plus",
+  "description": "Skills + MCP server for Claude Code, Codex, Hermes, or OpenClaw - headless MIKE+ automated modelling and analysis (inspect, edit, run, read, plot), no GUI.",
+  "git_url": "https://github.com/Zhonghao1995/Agentic-MIKE-Plus",
+  "author_github": "Zhonghao1995",
+  "category": "search",
+  "tags": [
+    "agenticai",
+    "claudeskills",
+    "codexskills",
+    "dhi",
+    "hermesskill"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://zhonghaoz.ca/projects.html"
+}
