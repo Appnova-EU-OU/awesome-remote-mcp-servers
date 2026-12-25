@@ -1,0 +1,17 @@
+{
+  "name": "gov-data-mcp",
+  "description": "US government open-data tools for AI agents, as one MCP server - EPA, FEMA, USGS, NOAA, FAA, USACE, FDIC, HUD and more. Runs locally: npx gov-data-mcp",
+  "git_url": "https://github.com/malonestar/gov-data-mcp",
+  "author_github": "malonestar",
+  "category": "security",
+  "tags": [
+    "aiagents",
+    "apify",
+    "duediligence",
+    "environmentaldata",
+    "epa"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://www.npmjs.com/package/gov-data-mcp"
+}
