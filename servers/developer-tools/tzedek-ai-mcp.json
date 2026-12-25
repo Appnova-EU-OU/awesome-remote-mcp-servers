@@ -1,0 +1,11 @@
+{
+  "name": "Learn AI with Yaakov Tzedek",
+  "description": "Official public, no-auth, read-only MCP server for practical AI guides, courses, learning paths and latest AI news from tzedek.me.",
+  "git_url": "https://github.com/YaakovTzedek/tzedek-ai-mcp",
+  "homepage": "https://tzedek.me/en/mcp",
+  "author_github": "YaakovTzedek",
+  "category": "developer-tools",
+  "tags": ["mcp", "learning", "guides", "documentation", "ai"],
+  "license": "MIT",
+  "status": "active"
+}
