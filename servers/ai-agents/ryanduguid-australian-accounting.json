@@ -1,0 +1,17 @@
+{
+  "name": "australian-accounting",
+  "description": "Australian tax and payroll calculators for accountants. Run the MCP server with Python or use the native Rust build with 83 rate records and 181 worksheet schemas. Use synthetic data only.",
+  "git_url": "https://github.com/ryanduguid/australian-accounting",
+  "author_github": "ryanduguid",
+  "category": "ai-agents",
+  "tags": [
+    "accounting",
+    "accountingai",
+    "agentskills",
+    "ato",
+    "atobenchmarks"
+  ],
+  "license": "AGPL-3.0",
+  "status": "active",
+  "homepage": "https://duguid.com.au/tools/australian-tax-ai-agents/"
+}
