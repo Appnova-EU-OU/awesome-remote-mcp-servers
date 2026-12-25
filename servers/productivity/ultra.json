@@ -1,0 +1,17 @@
+{
+  "name": "Ultra",
+  "description": "Hosted remote MCP server for a team's Ultra workspace: search and update team knowledge, find and run shared skills, and create or find work cards within that person's workspace permissions.",
+  "git_url": "https://github.com/ultramcp/ultra-plugins",
+  "homepage": "https://www.ultramcp.com",
+  "author_github": "ultramcp",
+  "category": "productivity",
+  "tags": [
+    "knowledge",
+    "memory",
+    "productivity",
+    "remote",
+    "oauth"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
