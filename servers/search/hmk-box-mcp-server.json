@@ -1,0 +1,16 @@
+{
+  "name": "box-mcp-server",
+  "description": "A Box model context protocol server to search, read and access files",
+  "git_url": "https://github.com/hmk/box-mcp-server",
+  "author_github": "hmk",
+  "category": "search",
+  "tags": [
+    "box",
+    "search",
+    "read",
+    "access",
+    "files"
+  ],
+  "license": "BSD-3-Clause",
+  "status": "active"
+}
