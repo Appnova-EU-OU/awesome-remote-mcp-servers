@@ -1,0 +1,19 @@
+{
+  "name": "Eventtia MCP",
+  "description": "Official remote MCP server (https://connect-mcp.eventtia.com/mcp, Streamable HTTP, OAuth 2.1) with 51 tools to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant.",
+  "git_url": "https://github.com/Eventtia/connect-mcp-server",
+  "homepage": "https://www.eventtia.com/mcp-server/",
+  "author_github": "Eventtia",
+  "category": "productivity",
+  "tags": [
+    "events",
+    "attendees",
+    "registrations",
+    "event-management",
+    "remote-mcp",
+    "oauth",
+    "productivity"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
