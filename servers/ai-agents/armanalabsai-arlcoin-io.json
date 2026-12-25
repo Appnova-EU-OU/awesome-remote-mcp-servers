@@ -1,0 +1,17 @@
+{
+  "name": "arlcoin.io",
+  "description": "ARL Protocol: verification and public proofs for AI agent work on Base. Staked validators re-run the work and sign a proof anyone can check; escrow for large payments. Contracts, SDKs (TypeScript, Python, n8n), MCP server for LangChain, CrewAI, Microsoft Agent Framework, Google ADK and more.",
+  "git_url": "https://github.com/armanalabsai/arlcoin.io",
+  "author_github": "armanalabsai",
+  "category": "ai-agents",
+  "tags": [
+    "agentframework",
+    "aiagents",
+    "aipayments",
+    "aiverification",
+    "autonomousagents"
+  ],
+  "license": "Apache-2.0",
+  "status": "active",
+  "homepage": "https://arlcoin.io"
+}
