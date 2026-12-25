@@ -1,0 +1,16 @@
+{
+  "name": "proxy-shopping-web",
+  "description": "Browser app, guided demo, TypeScript protocol core and MCP server for proxy-shopping (P2P proxy shopping with a 2-of-3 escrow)",
+  "git_url": "https://github.com/pad01g/proxy-shopping-web",
+  "author_github": "pad01g",
+  "category": "developer-tools",
+  "tags": [
+    "escrow",
+    "mcp",
+    "mcpserver",
+    "nostr",
+    "proxyshopping"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
