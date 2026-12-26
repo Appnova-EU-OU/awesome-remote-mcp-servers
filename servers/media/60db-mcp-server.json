@@ -1,0 +1,30 @@
+{
+  "name": "60db MCP Server",
+  "description": "Text to speech, speech to text, voice cloning and transcription tools for AI agents, backed by the 60db voice API. Also hosted at https://mcp.60db.ai/mcp with OAuth sign-in.",
+  "git_url": "https://github.com/60db-ai/mcp",
+  "homepage": "https://60db.ai",
+  "author_github": "60db-ai",
+  "category": "media",
+  "tags": [
+    "tts",
+    "speech-to-text",
+    "voice",
+    "voice-cloning",
+    "audio",
+    "transcription"
+  ],
+  "env_keys": [
+    {
+      "key": "SIXTYDB_API_KEY",
+      "kind": "required",
+      "description": "60db API key from the 60db dashboard (Developers, API keys)."
+    },
+    {
+      "key": "SIXTYDB_API_BASE_URL",
+      "kind": "optional",
+      "description": "API base URL. Default: https://api.60db.ai"
+    }
+  ],
+  "license": "MIT",
+  "status": "active"
+}
