@@ -1,0 +1,18 @@
+{
+  "name": "RPG AI Selfie",
+  "description": "Official remote Streamable HTTP MCP server for RPG AI Selfie (OAuth 2.1 DCR + PKCE). Browse 39+ character races, 30 classes/scenes, and 8 poses, manage consensual selfie pools, check orders, jobs, and gold balance, and generate face-locked fantasy RPG portraits. Endpoint: https://rpgaiselfie.com/mcp",
+  "git_url": "https://github.com/PeacekeeperMCP/rpg-ai-selfie-mcp",
+  "homepage": "https://rpgaiselfie.com/connect",
+  "author_github": "PeacekeeperMCP",
+  "category": "media",
+  "tags": [
+    "remote-mcp",
+    "streamable-http",
+    "oauth",
+    "fantasy-portraits",
+    "character-art",
+    "rpg"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
