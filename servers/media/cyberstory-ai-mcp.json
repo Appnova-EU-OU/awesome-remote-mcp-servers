@@ -1,0 +1,18 @@
+{
+  "name": "CyberStory AI",
+  "description": "Official remote Streamable HTTP MCP server for CyberStory AI (OAuth 2.1 DCR + PKCE). Browse and author interactive fiction: search published stories and reading adventures, create and revise story drafts, choose cover and scene art styles, and submit stories for review. Endpoint: https://cyberstory.ai/mcp",
+  "git_url": "https://github.com/PeacekeeperMCP/cyberstory-ai-mcp",
+  "homepage": "https://cyberstory.ai/connect",
+  "author_github": "PeacekeeperMCP",
+  "category": "media",
+  "tags": [
+    "remote-mcp",
+    "streamable-http",
+    "oauth",
+    "interactive-fiction",
+    "storytelling",
+    "ai-writing"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
