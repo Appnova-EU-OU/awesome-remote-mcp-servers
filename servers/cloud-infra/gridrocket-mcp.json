@@ -1,0 +1,18 @@
+{
+  "name": "GridRocket",
+  "description": "Official remote Streamable HTTP MCP server for GridRocket (OAuth 2.1 DCR + PKCE). Browse 45 cloud AI agent server plans across Hermes, Paperclip, PasClaw, OpenClaw, and OpenCode, inspect health checks, launch, reboot, or destroy instances, and send HTTP requests to deployed agents with token injection. Endpoint: https://gridrocket.dev/mcp",
+  "git_url": "https://github.com/PeacekeeperMCP/gridrocket-mcp",
+  "homepage": "https://gridrocket.dev/connect",
+  "author_github": "PeacekeeperMCP",
+  "category": "cloud-infra",
+  "tags": [
+    "remote-mcp",
+    "streamable-http",
+    "oauth",
+    "cloud-servers",
+    "agent-hosting",
+    "openclaw"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
