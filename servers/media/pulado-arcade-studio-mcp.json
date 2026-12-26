@@ -1,0 +1,18 @@
+{
+  "name": "Pulado Arcade Studio",
+  "description": "Official remote Streamable HTTP MCP server for Pulado Arcade Studio (OAuth 2.1 DCR + PKCE). Design, customize, play-test, and publish HTML5 browser arcade games across 35 tools: templates, player/enemy/level specs, mods, sprites, music, browser sprite checks, and live pulado.app links. Endpoint: https://www.pulado.com/mcp",
+  "git_url": "https://github.com/PeacekeeperMCP/pulado-arcade-studio-mcp",
+  "homepage": "https://www.pulado.com/connect",
+  "author_github": "PeacekeeperMCP",
+  "category": "media",
+  "tags": [
+    "remote-mcp",
+    "streamable-http",
+    "oauth",
+    "html5-games",
+    "arcade-studio",
+    "game-dev"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
