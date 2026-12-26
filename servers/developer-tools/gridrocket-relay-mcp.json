@@ -1,0 +1,18 @@
+{
+  "name": "GridRocket Relay",
+  "description": "Official remote Streamable HTTP MCP server for GridRocket Relay (OAuth 2.1 DCR + PKCE or Bearer token). Connect AI assistants to paired local Windows Delphi or Free Pascal compilers to check versions, upload source archives, run builds, inspect diagnostics, and fetch artifacts. Endpoint: https://gridrocket.dev/mcp/relay",
+  "git_url": "https://github.com/PeacekeeperMCP/gridrocket-relay-mcp",
+  "homepage": "https://gridrocket.dev/relay",
+  "author_github": "PeacekeeperMCP",
+  "category": "developer-tools",
+  "tags": [
+    "remote-mcp",
+    "streamable-http",
+    "oauth",
+    "delphi",
+    "free-pascal",
+    "remote-compiler"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
