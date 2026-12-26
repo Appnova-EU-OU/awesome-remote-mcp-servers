@@ -1,0 +1,18 @@
+{
+  "name": "ion7",
+  "description": "Official remote Streamable HTTP MCP server for ion7 (OAuth 2.1 DCR + PKCE). Build, preview, and deploy full-stack Object Pascal (Free Pascal + HTMX) and PHP web apps: inspect runtimes and projects, create or duplicate apps, steer builds, approve plans, check previews, and publish live URLs. Endpoint: https://ion7.com/mcp",
+  "git_url": "https://github.com/PeacekeeperMCP/ion7-mcp",
+  "homepage": "https://ion7.com/docs/agent-integrations",
+  "author_github": "PeacekeeperMCP",
+  "category": "developer-tools",
+  "tags": [
+    "remote-mcp",
+    "streamable-http",
+    "oauth",
+    "object-pascal",
+    "free-pascal",
+    "php-htmx"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
