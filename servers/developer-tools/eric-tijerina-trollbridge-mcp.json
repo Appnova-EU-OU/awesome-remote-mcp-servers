@@ -1,0 +1,14 @@
+{
+  "name": "trollbridge-mcp",
+  "description": "MCP server for trollbridge-mcp by @eric-tijerina",
+  "git_url": "https://github.com/eric-tijerina/trollbridge-mcp",
+  "author_github": "eric-tijerina",
+  "category": "developer-tools",
+  "tags": [
+    "trollbridge",
+    "eric",
+    "tijerina"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
