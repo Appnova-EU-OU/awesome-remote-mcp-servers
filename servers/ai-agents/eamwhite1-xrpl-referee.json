@@ -1,0 +1,17 @@
+{
+  "name": "xrpl-referee",
+  "description": "MCP server for agent-to-agent payments on XRPL — trust scoring, crypto-condition escrow, AI audit with criteria_met/criteria_failed verdicts, NFT Issuer Registry, and machine-readable fee schedule",
+  "git_url": "https://github.com/eamwhite1/xrpl-referee",
+  "author_github": "eamwhite1",
+  "category": "ai-agents",
+  "tags": [
+    "aiagents",
+    "blockchain",
+    "mcp",
+    "mcpserver",
+    "modelcontextprotocol"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://www.agenttrustxrpl.com"
+}
