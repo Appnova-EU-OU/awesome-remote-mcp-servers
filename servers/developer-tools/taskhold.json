@@ -1,0 +1,19 @@
+{
+  "name": "Taskhold",
+  "description": "Taskhold is a hosted task list that you and Claude Code, Cursor or Codex share, with a live board that shows each agent's progress.",
+  "git_url": "https://github.com/gettaskhold/taskhold-plugin",
+  "homepage": "https://taskhold.com",
+  "author_github": "gettaskhold",
+  "category": "developer-tools",
+  "tags": [
+    "mcp",
+    "remote",
+    "task-list",
+    "coding-agents",
+    "mcp-server",
+    "claude-code",
+    "cursor"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
