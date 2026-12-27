@@ -1,0 +1,17 @@
+{
+  "name": "openpitch",
+  "description": "Open, real-time, fully-sourced intelligence on AI startups — MCP-native, zero-cost. A free PitchBook alternative your AI agent can read.",
+  "git_url": "https://github.com/Avierovich/openpitch",
+  "author_github": "Avierovich",
+  "category": "security",
+  "tags": [
+    "ai",
+    "claude",
+    "intelligence",
+    "mcp",
+    "opendata"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://avierovich.github.io/openpitch/"
+}
