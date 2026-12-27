@@ -1,0 +1,17 @@
+{
+  "name": "tas-guard",
+  "description": "Open-source guardrails for AI agents that trade: per-order and daily caps, approvals, kill switch and audit log between an agent and its broker MCP server or EVM wallet. By TradingAgentStack, the trust layer for AI agents and bots that touch money.",
+  "git_url": "https://github.com/intoApex/tas-guard",
+  "author_github": "intoApex",
+  "category": "security",
+  "tags": [
+    "aiagents",
+    "crypto",
+    "guardrails",
+    "llmsecurity",
+    "mcp"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://tradingagentstack.com/guard/"
+}
