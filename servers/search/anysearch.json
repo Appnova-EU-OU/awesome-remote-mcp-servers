@@ -1,0 +1,25 @@
+{
+  "name": "AnySearch MCP Server",
+  "description": "Unified remote Streamable HTTP MCP server for real-time web search, vertical domain search, parallel batch search, and full-page URL content extraction to Markdown (supports keyless anonymous trial and optional Bearer API key auth).",
+  "git_url": "https://github.com/anysearch-ai/anysearch-mcp-server",
+  "homepage": "https://www.anysearch.com",
+  "author_github": "anysearch-ai",
+  "category": "search",
+  "tags": [
+    "search",
+    "web-search",
+    "content-extraction",
+    "markdown",
+    "remote-mcp",
+    "official"
+  ],
+  "env_keys": [
+    {
+      "key": "ANYSEARCH_API_KEY",
+      "kind": "optional",
+      "description": "Optional AnySearch API key; keyless anonymous trial works without a key. Obtain one at https://www.anysearch.com."
+    }
+  ],
+  "license": "Apache-2.0",
+  "status": "active"
+}
