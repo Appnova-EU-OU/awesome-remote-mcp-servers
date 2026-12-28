@@ -1,0 +1,27 @@
+{
+  "name": "APIMaster MCP",
+  "description": "List available image and video models, start a render and retrieve the result by task ID. Hosted access uses OAuth. The local Node.js connector uses an API key. Generation is billed per use.",
+  "git_url": "https://github.com/apimaster-ai/apimaster-mcp",
+  "homepage": "https://apimaster.ai/mcp/setup",
+  "author_github": "apimaster-ai",
+  "category": "media",
+  "tags": [
+    "image-generation",
+    "video-generation",
+    "storyboarding"
+  ],
+  "env_keys": [
+    {
+      "key": "APIMASTER_API_KEY",
+      "kind": "required",
+      "description": "API key for the local stdio connector. Supply it through the process environment."
+    },
+    {
+      "key": "APIMASTER_ENABLE_GENERATION",
+      "kind": "optional",
+      "description": "Set to 1 to enable billable generation locally. Leave unset for lookups only."
+    }
+  ],
+  "license": "MIT",
+  "status": "active"
+}
