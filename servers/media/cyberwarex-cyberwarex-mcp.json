@@ -1,0 +1,17 @@
+{
+  "name": "cyberwarex-mcp",
+  "description": "CyberWareX MCP servers: pay-per-call x402 tools for AI agents (USDC on Base, no API key). Token safety/honeypot oracle, EVM chain data, web access (markdown/screenshot/PDF), wallet safety (tx sim, signature decode, address risk, ABI, URL phishing), speech-to-text.",
+  "git_url": "https://github.com/cyberwareX/cyberwarex-mcp",
+  "author_github": "cyberwareX",
+  "category": "media",
+  "tags": [
+    "agentic",
+    "aiagents",
+    "base",
+    "blockchain",
+    "defi"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://cyberwarex.com"
+}
