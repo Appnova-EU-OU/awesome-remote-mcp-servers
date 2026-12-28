@@ -1,0 +1,17 @@
+{
+  "name": "getsonar-mcp",
+  "description": "MCP server for SONAR: KYB due diligence for AI agents",
+  "git_url": "https://github.com/Ivanolegvak/getsonar-mcp",
+  "author_github": "Ivanolegvak",
+  "category": "ai-agents",
+  "tags": [
+    "duediligence",
+    "kyb",
+    "mcp",
+    "mcpserver",
+    "sanctionsscreening"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://getsonar.report/integrations"
+}
