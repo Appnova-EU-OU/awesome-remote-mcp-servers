@@ -1,0 +1,17 @@
+{
+  "name": "mcp-server",
+  "description": "MCP server for AxionQuant. Give AI agents and LLM apps natural-language access to real-time and historical stock prices, fundamentals, SEC filings, earnings, news, sentiment, and alternative data. npm i @axionquant/mcp",
+  "git_url": "https://github.com/axionquant/mcp-server",
+  "author_github": "axionquant",
+  "category": "ai-agents",
+  "tags": [
+    "aiagents",
+    "aitools",
+    "financialanalysis",
+    "financialdata",
+    "financialmodeling"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://axionquant.com/"
+}
