@@ -1,0 +1,11 @@
+{
+  "name": "Shuka Price",
+  "description": "AI subscription price lookup (ChatGPT Plus, Claude Pro, Gemini): operator price labeled as one sample beside market samples and official anchors, with source and check date. Remote, no API key.",
+  "git_url": "https://github.com/xwdeshenghuo/shuka-price",
+  "homepage": "https://shukaplanet.com/developers/mcp/",
+  "author_github": "xwdeshenghuo",
+  "category": "data-processing",
+  "tags": ["pricing", "ai-subscriptions", "price-comparison", "shopping", "data"],
+  "license": "MIT",
+  "status": "active"
+}
