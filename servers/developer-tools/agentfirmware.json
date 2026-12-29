@@ -1,0 +1,11 @@
+{
+  "name": "AgentFirmware",
+  "description": "One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run.",
+  "git_url": "https://github.com/SweetKenneth/agentfirmware-mcp",
+  "homepage": "https://agentfirmware.com",
+  "author_github": "SweetKenneth",
+  "category": "developer-tools",
+  "tags": ["mcp", "ai-agents", "developer-tools"],
+  "license": "Apache-2.0",
+  "status": "active"
+}
