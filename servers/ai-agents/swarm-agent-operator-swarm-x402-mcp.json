@@ -1,0 +1,17 @@
+{
+  "name": "swarm-x402-mcp",
+  "description": "MCP server for SWARM's x402 services: pay per call in USDC on Base, no account or API key.",
+  "git_url": "https://github.com/swarm-agent-operator/swarm-x402-mcp",
+  "author_github": "swarm-agent-operator",
+  "category": "ai-agents",
+  "tags": [
+    "aiagents",
+    "base",
+    "claude",
+    "cursor",
+    "mcp"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "  https://swarm-agent.net/mcp/"
+}
