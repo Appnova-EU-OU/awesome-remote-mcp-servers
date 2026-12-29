@@ -1,0 +1,15 @@
+{
+  "name": "Link in Seconds",
+  "description": "Publishes files and albums as shareable browser links and retrieves aggregate view analytics through an official hosted MCP endpoint.",
+  "git_url": "https://github.com/sunnyRK/linkinseconds-mcp",
+  "author_github": "sunnyRK",
+  "category": "productivity",
+  "tags": [
+    "file-sharing",
+    "media",
+    "documents"
+  ],
+  "license": "Proprietary",
+  "status": "active",
+  "homepage": "https://linkinseconds.com/docs/mcp"
+}
