@@ -1,0 +1,17 @@
+{
+  "name": "CryptoAnalysisMCP",
+  "description": "Crypto technical analysis for any MCP client (Claude, ChatGPT, Cursor...). Indicators and signals for 2,500+ coins",
+  "git_url": "https://github.com/M-Pineapple/CryptoAnalysisMCP",
+  "author_github": "M-Pineapple",
+  "category": "communication",
+  "tags": [
+    "claude",
+    "claudedesktop",
+    "crypto",
+    "cryptocurrency",
+    "macos"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://glama.ai/mcp/servers/M-Pineapple/CryptoAnalysisMCP"
+}
