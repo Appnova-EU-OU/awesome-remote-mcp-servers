@@ -1,0 +1,16 @@
+{
+  "name": "oceanalt-aml-mcp",
+  "description": "AML/compliance screening MCP server for AI agents — a verdict with verifiable evidence before money moves. Free tools, no key. npm: oceanalt-aml-mcp",
+  "git_url": "https://github.com/OceanAlt666/oceanalt-aml-mcp",
+  "author_github": "OceanAlt666",
+  "category": "ai-agents",
+  "tags": [
+    "geminicliextension",
+    "oceanalt",
+    "aml",
+    "compliance",
+    "screening"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
