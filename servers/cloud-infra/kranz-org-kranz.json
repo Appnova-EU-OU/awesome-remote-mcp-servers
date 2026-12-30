@@ -1,0 +1,17 @@
+{
+  "name": "kranz",
+  "description": "Run your dev stack across local processes, containers, and remote hosts from one TUI, CLI, and MCP server.",
+  "git_url": "https://github.com/kranz-org/kranz",
+  "author_github": "kranz-org",
+  "category": "cloud-infra",
+  "tags": [
+    "devtools",
+    "docker",
+    "go",
+    "homebrew",
+    "mcp"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://kranz-org.github.io/kranz/"
+}
