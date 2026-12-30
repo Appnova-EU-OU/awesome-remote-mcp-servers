@@ -1,0 +1,16 @@
+{
+  "name": "gst-einvoice-mcp",
+  "description": "Turns Indian GST tax invoices into government INV-01 JSON. Tells you exactly what it couldn't read, and never invents a value to fill a gap. MCP server with OCR, deterministic extraction, and a grounded LLM stage.",
+  "git_url": "https://github.com/411sst/gst-einvoice-mcp",
+  "author_github": "411sst",
+  "category": "ai-agents",
+  "tags": [
+    "documentextraction",
+    "gst",
+    "gstin",
+    "gstininvoice",
+    "india"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
