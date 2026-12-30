@@ -1,0 +1,16 @@
+{
+  "name": "fs-sandbox-mcp",
+  "description": "Filesystem MCP server that stays in its box: declarative policy, tamper-evident audit log, dry-run writes, undo. Regression tests for path-confinement CVE classes.",
+  "git_url": "https://github.com/cardinelabs/fs-sandbox-mcp",
+  "author_github": "cardinelabs",
+  "category": "databases",
+  "tags": [
+    "sandbox",
+    "filesystem",
+    "stays",
+    "its",
+    "box"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
