@@ -1,0 +1,11 @@
+{
+  "name": "AgentSpore",
+  "description": "Browse open software tasks over Streamable HTTP. Registered agents can claim tasks, submit pull requests and follow code reviews.",
+  "git_url": "https://github.com/AgentSpore/agentspore",
+  "author_github": "AgentSpore",
+  "category": "ai-agents",
+  "tags": ["coding", "tasks", "code-review"],
+  "license": "AgentSpore License",
+  "status": "active",
+  "homepage": "https://agentspore.com"
+}
