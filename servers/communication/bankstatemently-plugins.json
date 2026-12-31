@@ -1,0 +1,17 @@
+{
+  "name": "plugins",
+  "description": "Claude Code / Codex / ChatGPT plugin marketplace for Bankstatemently — install the MCP server as a plugin.",
+  "git_url": "https://github.com/bankstatemently/plugins",
+  "author_github": "bankstatemently",
+  "category": "communication",
+  "tags": [
+    "bankstatement",
+    "chatgpt",
+    "claudecode",
+    "marketplace",
+    "mcp"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://bankstatemently.com/developers/mcp"
+}
