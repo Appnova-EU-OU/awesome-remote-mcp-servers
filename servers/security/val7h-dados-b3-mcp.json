@@ -1,0 +1,17 @@
+{
+  "name": "dados-b3-mcp",
+  "description": "MCP server for the Brazilian stock market (B3). Site: https://dadosb3.com · endpoint https://dadosb3.com/mcp/ · 36 read-only tools: CVM fundamentals, dividends, FIIs, ETFs, BDRs, delisted companies. Most tools need no key. Servidor MCP da bolsa brasileira: ações, dividendos, FIIs, CVM.",
+  "git_url": "https://github.com/Val7h/dados-b3-mcp",
+  "author_github": "Val7h",
+  "category": "security",
+  "tags": [
+    "acoes",
+    "api",
+    "b3",
+    "bovespa",
+    "brazil"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://dadosb3.com/?de=github"
+}
