@@ -1,0 +1,16 @@
+{
+  "name": "honest-pl-holidays-mcp",
+  "description": "Local MCP server for Polish public holidays and business-day math",
+  "git_url": "https://github.com/bartosz-kuc/honest-pl-holidays-mcp",
+  "author_github": "bartosz-kuc",
+  "category": "developer-tools",
+  "tags": [
+    "businessdays",
+    "holidays",
+    "honestmcp",
+    "mcp",
+    "mcpserver"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
