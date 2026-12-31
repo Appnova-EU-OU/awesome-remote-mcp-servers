@@ -1,0 +1,11 @@
+{
+  "name": "Linnex",
+  "description": "Search documents with RAG, retrieve decisions from project memory and check team tasks. Connect to https://linnex.io/mcp over Streamable HTTP. Discovery is public. Tool calls use OAuth.",
+  "git_url": "https://github.com/zamb124/linnex-plugins",
+  "author_github": "zamb124",
+  "category": "productivity",
+  "tags": ["documents", "rag", "memory", "tasks", "oauth"],
+  "license": "Proprietary",
+  "status": "active",
+  "homepage": "https://linnex.io/documentation/en/mcp/"
+}
