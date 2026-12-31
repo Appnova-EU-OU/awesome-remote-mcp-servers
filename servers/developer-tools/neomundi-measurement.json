@@ -1,0 +1,14 @@
+{
+  "name": "NeoMundi Measurement",
+  "description": "Provides behavioral measurements for AI executions via an authenticated Streamable HTTP MCP endpoint. Hosted calls are subject to service quota and billing.",
+  "git_url": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+  "author_github": "neomundi-io",
+  "category": "developer-tools",
+  "tags": [
+    "measurement",
+    "observability",
+    "ai"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
