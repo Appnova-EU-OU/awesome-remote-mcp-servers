@@ -1,0 +1,17 @@
+{
+  "name": "quantdata-plugin",
+  "description": "Measured market statistics over MCP — remote server at https://api.quantdata.uk/mcp, no API key needed to try. Day-type probabilities, Weis volume waves, options max pain, dealer gamma. Claude Code plugin + Codex + Gemini CLI included.",
+  "git_url": "https://github.com/celineycn/quantdata-plugin",
+  "author_github": "celineycn",
+  "category": "ai-agents",
+  "tags": [
+    "agentskills",
+    "claudecodeplugin",
+    "geminicliextension",
+    "marketdata",
+    "mcp"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://quantdata.uk"
+}
