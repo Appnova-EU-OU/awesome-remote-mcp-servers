@@ -1,0 +1,16 @@
+{
+  "name": "honest-vies-mcp",
+  "description": "Local MCP server for EU VIES VAT number validator with consultation number for legal audit proof",
+  "git_url": "https://github.com/bartosz-kuc/honest-vies-mcp",
+  "author_github": "bartosz-kuc",
+  "category": "developer-tools",
+  "tags": [
+    "euvat",
+    "honestmcp",
+    "mcp",
+    "mcpserver",
+    "python"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
