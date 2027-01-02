@@ -1,0 +1,17 @@
+{
+  "name": "mcp-gauge",
+  "description": "Truth Bear — Trustless Autonomous AI Circuit-Breaker Node. 3-light (BLUE/YELLOW/RED) × 8-domain stop-loss & fail-safe cutoff enforced on Base Mainnet (BeaconV2 + AgentVault) and via x402 API, zero babysitting.",
+  "git_url": "https://github.com/CHANGCHINFU/mcp-gauge",
+  "author_github": "CHANGCHINFU",
+  "category": "security",
+  "tags": [
+    "aiagents",
+    "airquality",
+    "climatedata",
+    "drought",
+    "fintech"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "homepage": "https://truthbear.co"
+}
