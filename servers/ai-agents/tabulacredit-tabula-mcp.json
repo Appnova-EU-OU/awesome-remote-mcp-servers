@@ -1,0 +1,16 @@
+{
+  "name": "tabula-mcp",
+  "description": "Credit for AI agents on Robinhood Chain and Base, as an MCP server",
+  "git_url": "https://github.com/tabulacredit/tabula-mcp",
+  "author_github": "tabulacredit",
+  "category": "ai-agents",
+  "tags": [
+    "tabula",
+    "credit",
+    "agents",
+    "robinhood",
+    "chain"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
