@@ -1,0 +1,16 @@
+{
+  "name": "dex-data-mcp",
+  "description": "MCP server for live multi-chain DEX market data: token prices, liquidity depth, pool reserves, best execution venue and pre-trade slippage across BNB Chain, Polygon, Arbitrum, Base and Avalanche. Free tier, no API key.",
+  "git_url": "https://github.com/donnywin85/dex-data-mcp",
+  "author_github": "donnywin85",
+  "category": "ai-agents",
+  "tags": [
+    "aiagents",
+    "arbitrum",
+    "avalanche",
+    "base",
+    "claude"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
