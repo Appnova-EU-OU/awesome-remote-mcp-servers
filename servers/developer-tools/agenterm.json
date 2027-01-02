@@ -1,0 +1,16 @@
+{
+  "name": "Agenterm",
+  "description": "An MCP server for remote terminal assistance. The target user approves access in the Rust CLI, can see commands and output, and can disconnect at any time. The server relays terminal traffic.",
+  "git_url": "https://github.com/Heming9/agenterm",
+  "author_github": "Heming9",
+  "category": "developer-tools",
+  "tags": [
+    "terminal",
+    "remote-assistance",
+    "troubleshooting",
+    "mcp"
+  ],
+  "license": "Apache-2.0",
+  "status": "active",
+  "homepage": "https://github.com/Heming9/agenterm/blob/main/docs/usage.md"
+}
