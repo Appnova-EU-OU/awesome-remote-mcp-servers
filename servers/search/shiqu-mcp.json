@@ -1,0 +1,11 @@
+{
+  "name": "Shiqu MCP",
+  "description": "Discover new tech products and rankings via a remote MCP; product search and detail lookup. Read-only tools need no token.",
+  "git_url": "https://github.com/reenva/shiqu-MCP",
+  "homepage": "https://www.shiqu.net",
+  "author_github": "reenva",
+  "category": "search",
+  "tags": ["search", "product-discovery", "rankings", "products", "directory"],
+  "license": "MIT",
+  "status": "active"
+}
