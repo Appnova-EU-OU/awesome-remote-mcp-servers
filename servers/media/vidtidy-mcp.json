@@ -1,0 +1,24 @@
+{
+  "name": "VidTidy MCP",
+  "description": "Remote MCP server (Streamable HTTP, API-key auth) with 10 tools for AI video cleanup of own or licensed footage: subtitle/watermark removal, restoration, subtitle replacement, transcription and AI-content checks. Pricing: https://vidtidy.cn/pricing",
+  "git_url": "https://github.com/langgoo5249-a11y/vidtidy-mcp",
+  "homepage": "https://vidtidy.cn",
+  "author_github": "langgoo5249-a11y",
+  "category": "media",
+  "tags": [
+    "mcp",
+    "video",
+    "subtitles",
+    "media",
+    "remote"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "env_keys": [
+    {
+      "key": "VIDTIDY_API_KEY",
+      "kind": "required",
+      "description": "VidTidy API key from https://api.vidtidy.cn"
+    }
+  ]
+}
