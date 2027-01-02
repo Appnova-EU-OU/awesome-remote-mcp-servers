@@ -1,0 +1,11 @@
+{
+  "name": "Shiqu MCP",
+  "description": "Shiqu MCP lets AI clients discover new tech products, browse daily/weekly/monthly rankings, search products and read details. Read-only tools need no token; drafting and submitting products use OAuth.",
+  "git_url": "https://github.com/reenva/shiqu-MCP",
+  "homepage": "https://www.shiqu.net/mcp",
+  "author_github": "reenva",
+  "category": "search",
+  "tags": ["mcp", "shiqu", "tech-products", "rankings", "product-discovery", "search"],
+  "license": "MIT",
+  "status": "active"
+}
